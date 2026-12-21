@@ -17,6 +17,7 @@ Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân
 "Tôi cũng nghĩ vậy," người đàn ông mỉm cười đáp. Đôi mắt ông sâu thẳm và sắc sảo, dù những nếp nhăn quanh khóe mắt tố cáo ông đã ngoài năm mươi. "Cậu thấy tên tôi trên đó rồi đấy. Chúng ta nói chuyện làm ăn một chút được chứ?"
 
 <!-- 
+
 Bạn đặt nội dung muốn giấu vào giữa <!-- và --> ở bất kỳ vị trí nào trong bài (trên đầu, giữa truyện hoặc cuối bài
 
 GHI CHÚ RIÊNG CỦA NGƯỜI DỊCH (Độc giả sẽ không thấy phần này):
