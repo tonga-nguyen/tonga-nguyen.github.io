@@ -339,3 +339,9 @@ blockquote {
   font-style: italic;
   color: #1a1817;
 }
+
+/* --- CĂN GIỮA TIÊU ĐỀ BÀI VIẾT --- */
+.post h1, .posts > .post h1 {
+  text-align: center;
+}
+
