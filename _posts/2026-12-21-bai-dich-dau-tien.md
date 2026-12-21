@@ -83,6 +83,176 @@ Trong lúc đổi phỉnh lấy tiền, Nick hy vọng vận may của họ sẽ
 
 <p style="text-align: center;">✦ ✦ ✦</p>
 
+Nhà của Hope Trennis là một căn nhà phố tuyệt đẹp nằm rất gần Quảng trường Belgrave – kiểu nhà có lò sưởi trong mỗi phòng và một cụm ống khói cổ kính trên mái. Dù Hope là một nữ diễn viên người Mỹ, cô đã định cư ở London hơn một năm nay – kể từ khi hoàn tất việc quay bộ phim cực kỳ ăn khách "100 Minutes". Nick vốn không phải người mê phim ảnh, nhưng anh đã xem tác phẩm đó: một bộ phim rượt đuổi nghẹt thở mà toàn bộ diễn biến diễn ra gói gọn trong đúng một trăm phút thời lượng của chính bộ phim. Giờ đây, khoảng một năm sau ngày công chiếu tại các rạp ở London, bộ phim sắp được phát sóng trên đài truyền hình BBC.
+
+"Thể loại này thường do các kênh truyền hình thương mại phát sóng," Poland giải thích khi họ bước vào nhà và được một người quản gia mặc đồng phục đón tiếp. "Nhưng vì hiện tại Hope đang sống ở đây, cô ấy đã thu xếp để lần này phim được chiếu trọn vẹn không bị ngắt quãng."
+
+Nick và Gloria đưa áo khoác cho người quản gia. "Nhìn chỗ này xem, Nicky!" Gloria reo lên. "Nó cứ như một cung điện ấy!"
+
+Nick, người từng đặt chân vào bên trong Cung điện Buckingham, tỏ ra ít choáng ngợp hơn. Dẫu vậy, anh cũng phải thừa nhận quý cô này có gu thẩm mỹ tinh tế. Anh đang ngước nhìn chiếc đèn chùm nhiều tầng thì đích thân Hope Trennis xuất hiện, lướt về phía họ trong bộ váy voan hồng bồng bềnh như mây.
+
+"Anh chắc hẳn là một trong các quý ông bên đài BBC," cô chào Nick. "Thật quý hóa quá khi anh tới dự."
+
+"Thực ra, tôi là—"
+
+"Cậu ấy là một người bạn từ Mỹ sang," Felix Poland đỡ lời. "Nick Velvet. Còn đây là Gloria, vợ cậu ấy."
+Gloria đã quá quen với kiểu giới thiệu đó nên chẳng hề biến sắc. Cô đang mải mê đắm chìm trong dung nhan của Hope Trennis ở khoảng cách chỉ chừng ba bước chân. Nick cũng phải công nhận cô ta là một người phụ nữ xinh đẹp – trông có lẽ đứng tuổi hơn đôi chút so với trên màn ảnh, nhưng sức quyến rũ thì không hề suy giảm. Ngay cả khi cô quay sang Poland buông một câu cộc lốc: "Tôi không ngờ lại thấy ông ở đây," trong lời nói cũng không lộ vẻ cay nghiệt nào đáng kể. Bất kể chuyện gì từng xảy ra giữa hai người, cô cũng sẽ không để nó làm xáo trộn sự điềm tĩnh của mình trong đêm nay.
+
+"Tôi vẫn được mời chứ?" Poland mỉm cười hỏi cô.
+
+"Tất nhiên  . Mời vào trong dùng một ly trước khi phim bắt đầu chiếu. Tôi hứa sẽ không bỏ độc ông đâu."
+
+Ông bắn về phía cô một ánh nhìn giận dữ, nhưng cô đã quay lưng bước đi. Họ theo chân cô vào một phòng khách rộng lớn, nơi có chừng ba mươi vị khách đang trò chuyện theo từng nhóm nhỏ trong lúc một cô hầu gái bưng khay đồ uống đi mời theo đúng phong cách thượng lưu. "Sống thế này mới là sống chứ," Gloria thì thầm.
+
+Nick cảm thấy mình hơi giống tay trộm quý tộc trong những cuốn truyện cũ về nhân vật Raffles. Liếc nhìn những chuỗi vòng cổ và nhẫn kim cương lấp lánh trên người các quý bà, anh phải tự nhắc nhở bản thân rằng mình tới đây để đánh cắp một thứ chẳng hề giá trị hơn tờ báo ngày hôm qua.
+
+Hope Trennis dẫn họ tới chỗ một người đàn ông mảnh khảnh đeo kính kiểu thời thượng với mái tóc đen dài phủ kín tai. "Đây là bạn tôi, Eric Noble bên đài BBC. Cậu biết Felix rồi đấy, Eric, còn đây là Nick Velvet cùng vợ anh ấy, Gloria, mới từ Mỹ sang."
+
+Họ bắt tay nhau một lượt rồi Hope vội vã lướt đi chào những vị khách đến muộn. "Đây là lần đầu anh tới đây à?" Noble hỏi Nick. Chắc hẳn đó là câu mở đầu xã giao quen thuộc của ông ta dành cho du khách Mỹ.
+
+"Không, tôi từng sang đây hồi năm '71 rồi." Nick châm một trong những điếu thuốc hiếm hoi mà anh tự nuông chiều bản thân hút trong kỳ nghỉ này, phớt lờ vẻ mặt nhăn nhó của Gloria.
+"Cậu sẽ thấy nhiều thứ đã thay đổi kể từ hồi đó đấy." Noble hất hàm về phía chiếc tivi màu. "Tôi đoán là cậu đã xem bộ phim này rồi chứ?"
+
+Nick gật đầu. "Chúng tôi đã xem hồi ở Mỹ."
+
+"Tôi là người hâm mộ cuồng nhiệt của Hope đấy," Gloria góp lời.
+
+Nick để cô đứng trò chuyện với Eric Noble, còn mình kéo Poland sang một bên. "Tôi nên tìm ở đâu trước? Ông có nhắc tới một chiếc két sắt trong phòng làm việc. Hay tôi nên kiểm tra các thùng rác trước?"
+Vị thân chủ của anh khịt mũi. "Học lỏm từ ngữ kiểu Anh của chúng tôi nhanh thế à, Velvet? Không, khả năng cao là nó nằm trong két sắt, hoặc đâu đó khác trong phòng làm việc của cô ấy. Tôi chắc chắn sáng hôm qua một cây bút chuyên mục của tờ báo đã gửi cho cô ấy một tờ, và tôi không nghĩ cô ấy tiêu hủy nó sớm vậy đâu. Nhưng hãy cẩn thận đấy. Nếu cô ấy phát hiện ra cậu đang nhắm tới nó, cô ấy có thể đốt phăng nó ngay lập tức."
+
+"Đừng lo."
+
+Hope Trennis đang đứng ở phía đầu phòng, ngay bên cạnh chiếc tivi, lên tiếng thu hút sự chú ý của mọi người. "Phim sắp bắt đầu rồi, thưa quý bà và quý ông. Mời mọi người ổn định chỗ ngồi. Sau khi phim kết thúc, chúng tôi sẽ phục vụ bữa tối tự chọn trong phòng làm việc."
+
+Nick liếc nhìn đồng hồ khi ánh đèn trong phòng dịu dần. Đúng 9 giờ 15 phút. Điều đó có nghĩa là bộ phim dài một trăm phút này sẽ kết thúc vào lúc 10 giờ 55, vì nó được phát liên tục không ngắt quãng. Anh tự hỏi tại sao lịch phát sóng truyền hình ở Anh lúc nào cũng có vẻ lẻ giờ như vậy. Ở quê nhà, chẳng có chương trình nào lại bắt đầu vào lúc 9 giờ 15 cả. Anh ngả lưng ra ghế để theo dõi phần mở đầu của "100 Minutes", mắt vẫn canh chừng cánh cửa phòng làm việc đang khép hờ. Bên trong vẫn bật đèn sáng, và thỉnh thoảng anh lại thấy người quản gia cùng cô hầu gái đi ngang qua khe nhìn hẹp của mình, đang chuẩn bị cho bữa tiệc đứng lát nữa. Anh nhận ra mình có thể sẽ chẳng có cơ hội nào để lẻn vào phòng làm việc mà không bị phát hiện.
+
+Bộ phim cứ thế tiếp diễn và anh chứng kiến một Hope Trennis nhanh nhẹn đến bất ngờ đang trèo qua hàng rào gỗ khi bị bọn người xấu truy đuổi. Cô vào vai người vợ trung niên của một cố vấn tổng thống, bị bọn bắt cóc săn lùng nhằm ép chồng cô phải giao nộp một số tài liệu tối mật cho chúng. Cốt truyện dễ đoán nhưng vẫn lôi cuốn.
+
+Nick liếc nhìn những chữ số phát sáng trên chiếc đồng hồ điện tử của mình.
+
+9:39.
+
+Đèn trong phòng làm việc vẫn sáng. Anh thoáng thấy cô hầu gái bưng một khay tách đi qua.
+
+Trên màn hình tivi, Hope tạm thời cắt đuôi được kẻ truy đuổi và trú ẩn tại một trạm xăng, nơi cô gặp một anh thợ máy điển trai. Trong khi Gloria dán mắt vào màn hình như thể chưa từng xem bộ phim này bao giờ, Nick ngày càng trở nên bồn chồn. Anh đang bỏ lỡ cơ hội hoàn hảo để lục soát phòng làm việc.
+
+9:52.
+
+Khi từng phút trôi qua, anh đinh ninh rằng người quản gia và cô hầu gái định ở lì trong phòng làm việc cho tới lúc dọn bữa tối. Thế nhưng, như thể lời cầu nguyện thầm lặng của anh được đáp lại, đèn trong phòng làm việc vụt tắt và cánh cửa mở ra. Hai người hầu lẻn vào phòng khách để xem nửa cuối của bộ phim.
+
+Lúc đó là 10:05.
+
+Trong bóng tối, không ai ngoài Gloria nhận ra anh rời khỏi ghế và lặng lẽ lách về phía cuối phòng. Phần lớn khán giả theo dõi bộ phim trong sự im lặng lịch sự, dù thỉnh thoảng Hope lại khiến mọi người bật cười râm ran bởi vài lời bình luận hướng về chính hình ảnh của mình trên màn ảnh. Nhân một khoảnh khắc gay cấn, Nick lẻn vào phòng làm việc tối om và khép cửa lại. Anh tin chắc ngay cả đám gia nhân cũng không hay biết.
+10:08. Anh bật đèn bàn và bắt tay vào việc. Anh có 47 phút để tìm tờ báo. Thừa thời gian.
+
+Nếu quả thực nó nằm trong phòng làm việc.
+
+10:15.
+
+Chiếc bàn làm việc chẳng có gì, chiếc tủ nhiều ngăn kê sát bức tường phía xa cũng vậy. Ánh mắt anh lướt qua lò sưởi và giá sách chật cứng, dò tìm nơi khả dĩ nhất để giấu một chiếc két sắt.
+
+Nick tìm thấy nó phía sau một trong những bức tranh treo tường, theo đúng phong cách truyền thống của người Anh. Khi thử xoay núm vặn, anh thực sự bắt đầu cảm thấy mình giống hệt Raffles, gã trộm quý tộc lừng danh.
+Chiếc két sắt đã cũ kỹ, loại không tốt lắm. Nhưng bản thân anh cũng chẳng phải tay phá két cừ khôi gì. Anh áp tai vào lớp kim loại lạnh ngắt và lắng nghe tiếng lách cách của các chốt khóa.
+
+Anh mất mười phút để dò ra con số đầu tiên.
+
+Anh bắt đầu lấm tấm mồ hôi. Đã 10:30. Liệu anh có làm xong trong hai mươi lăm phút không?
+
+Con số thứ hai khớp vào lúc 10:38. Anh đang chạy đua cực kỳ sát giờ. Anh nghe thấy tiếng reo hò vang lên từ phòng bên cạnh và biết khoảnh khắc cao trào nhất sắp sửa tới.
+
+Chỉ vài phút nữa thôi...
+
+Cánh cửa két bật mở lúc 10:51. Vẫn còn dư bốn phút.
+
+Anh đang thò tay vào bên trong két thì cánh cửa phòng bật mở và Eric Noble bước vào. Người đàn ông của đài BBC đưa mắt nhìn anh trong tích tắc rồi nhanh chóng đóng sập cửa lại trước khi những người khác kịp vào theo. "Chà! Chúng ta có gì ở đây thế này?"
+
+Trong két chẳng có gì ngoài một hộp trang sức bọc vải sa-tanh. Nick đóng cửa két, xoay vòng khóa số và treo bức tranh lại chỗ cũ. "Chỉ là luyện tay nghề cho khỏi lụt thôi," anh nói.
+
+"Tôi cũng thấy vậy."
+
+Cửa phòng làm việc lại mở ra và người quản gia vội vã bước vào để hoàn tất khâu bày biện thức ăn. Khách khứa đang ùn ùn kéo theo sau ông ta. Nick cố giữ vẻ bình tĩnh. "Vậy là đài BBC đã cắt mất bốn phút trong kiệt tác của Hope à?"
+
+"Không hề," Noble nói. "Ồ, tôi hiểu rồi! Anh căn giờ theo thời lượng của bộ phim. Anh đã không biết—"
+
+"Đồ ăn sẵn sàng rồi, mọi người," Hope Trennis thông báo. "Nhớ là có một ly sâm panh ở cuối bàn nhé."
+
+Felix Poland bước vào cùng Gloria. Ông ta liếc về phía Nick đứng, ánh mắt lộ vẻ dò hỏi. Nick phớt lờ và bước sang một bên cùng Eric Noble. "Anh là tên trộm đầu tiên tôi từng gặp đấy," người đàn ông của đài BBC nói. "Vì lòng trung thành với Hope, lẽ ra tôi phải tố giác anh."
+
+"Tôi chẳng lấy thứ gì cả. Và ‘két sắt bị mở’ chỉ là lời anh nói mà thôi."
+
+"Cũng đúng," Noble đồng tình. "Anh đang giở trò gì vậy, Velvet? Anh không phải loại trộm thường. Mà anh lại đi cùng với Felix Poland." Ngay khi vừa thốt ra những lời đó, một tia sáng lóe lên trong đầu anh ta. "Ôi trời! Lão cáo già đó thuê anh, đúng không?"
+
+"Thì sao?"
+
+Gloria tiến lại chỗ họ với một đĩa thức ăn. "Anh nên xếp hàng lấy đồ ăn đi, Nicky, kẻo hết sạch bây giờ."
+
+"Anh không nghĩ Hope Trennis lại để thiếu thức ăn đâu," anh nói, nhưng dù sao cũng nhập bọn xếp hàng cùng Noble.
+
+"Tôi mách cho cậu một mẹo cho lần sau nhé," Noble nói. "Một điểm kỳ lạ về mặt kỹ thuật trong hệ thống phát sóng truyền hình của Anh khiến tốc độ chiếu phim bị đẩy nhanh lên một cách khó nhận ra. Một bộ phim dài hai mươi lăm phút sẽ hụt mất một phút khi chiếu trên tivi của chúng tôi. Và bộ phim '100 Minutes' của Hope chiếu ở đây chỉ gói gọn trong chín mươi sáu phút nhanh gọn thôi."
+
+"Vậy là các anh không cắt xén gì cả."
+
+"Ồ, không. Cậu đã xem trọn vẹn đấy. Hay đúng hơn là cậu đã có thể xem trọn vẹn nếu không bận phá két sắt của Hope."
+
+Nick lấy một đĩa thức ăn, lòng đầy chán nản. Anh vừa bị gã này bắt quả tang tại trận rồi buông lời chế giễu, mà rốt cuộc vẫn chẳng biết tờ báo nằm ở đâu.
+
+Anh nhìn Hope tiến lại gần người quản gia và khoát tay về phía lò sưởi. "Không phải tôi đã bảo ông đốt ngay thứ đó đi rồi sao?" cô hỏi. Người quản gia lẩm bẩm xin lỗi rồi nhặt một que diêm dài.
+
+Lò sưởi!
+
+Ánh mắt Nick lập tức phóng tới đó, nhìn thấy tờ báo gấp gọn nằm ngay trên đống củi, và theo bản năng anh biết ngay đó chính là thứ mình đang tìm. Nó chỉ có giá trị với Poland chứ không phải với Hope Trennis, và cô ta muốn đốt bỏ nó.
+
+Anh quay phắt sang Gloria và thì thầm: "Xin lỗi em yêu" — rồi hất úp cả đĩa thức ăn của mình xuống vạt trước chiếc váy của cô.
+
+"Nicky!" cô hét toáng lên.
+
+Người quản gia, đang cúi rạp người về phía lò sưởi, nghe tiếng hét liền đứng thẳng dậy. Ông ta thổi tắt que diêm và vội vã chạy lại với chiếc khăn ăn.
+
+"Anh không hiểu sao mình lại vụng về đến thế," Nick lẩm bẩm. Anh bước vòng ra sau lưng người quản gia, và trong lúc mọi ánh mắt đều đổ dồn về phía Gloria, anh nhanh tay chộp lấy tờ báo từ trong lò sưởi. Trước khi nhét nó vào trong áo khoác, anh kiểm tra lại ngày phát hành. Đúng là tờ London Free Press ra ngày hôm qua.
+
+Anh quay lại đứng cạnh Gloria trong lúc người quản gia và cô hầu gái lau xong vết bẩn trên váy cho cô. "Sao anh nỡ làm thế với em?" cô hỏi.
+
+"Anh sẽ giải thích sau," anh nói khẽ. "Việc đó là bắt buộc."
+
+"Em không nghĩ hôm nay còn là ngày may mắn của tụi mình nữa đâu."
+
+"Cứ chờ xem."
+
+Họ ra về ngay sau đó, đích thân Hope Trennis tiễn họ ra tận cửa. Cô ta có vẻ nghi ngờ điều gì đó, nhưng không chắc chắn là chuyện gì. "Tôi hy vọng mọi người đã có một buổi tối vui vẻ," cô nói.
+
+"Một buổi tối vô cùng sinh lời," Felix Poland quả quyết với cô. "Cô sẽ sớm nhận được tin từ tôi."
+
+Nữ diễn viên nở một nụ cười nhạt. "Tôi mong là không quá sớm."
+
+Trên chiếc taxi quay về khách sạn, Nick đưa tờ báo cho ông ta. "Đây có phải thứ ông muốn không?"
+
+Felix Poland vội vã giở vào một trang bên trong. "Tôi sẽ cho cậu biết ngay bây giờ. Đúng rồi, chính là tờ này! Cậu làm việc cừ lắm, Velvet."
+
+"Chuyện này rốt cuộc là sao vậy?" Gloria hỏi.
+
+"Chồng cô là một tay trộm cực kỳ lão luyện. Còn cô cũng là một diễn viên xuất sắc khi đánh lạc hướng sự chú ý của bọn họ theo cách đó."
+
+"Ông ấy nói thế là ý gì, Nicky?"
+
+"Anh sẽ giải thích sau."
+
+Nhưng với Felix Poland, lúc này chính là thời điểm để giải thích. "Cậu thấy mẩu tin này trong chuyên mục 'Chuyện phiếm Mayfair' chứ? Ánh sáng hơi tối nên tôi sẽ đọc cho cậu nghe. 'Nữ diễn viên Hope Trennis vẫn đang đau buồn trước cái chết được cho là tự sát của người bạn thân nhất, Rena Poland. Trennis từ chối chấp nhận kết luận này và nói với bạn bè rằng Rena không phải kiểu người tự kết liễu đời mình, cô tuyên bố: "Nếu có thuốc độc trong ly rượu đó, nhiều khả năng chính chồng cô ta đã bỏ vào."' Hết mẩu tin, mở đầu vụ kiện. Chuyện này sẽ khiến Hope Trennis và tờ London Free Press phải trả giá một triệu bảng Anh!"
+
+"Tại sao ông bắt buộc phải lấy bằng được đúng tờ báo đó?"
+
+"Bọn họ đã cho dừng máy in và rút mẩu tin đó ra ngay từ đầu đợt phát hành. Họ khăng khăng rằng không có bản in nào bị lọt ra ngoài, nhưng khi nghe phong thanh chuyện này, tôi biết nếu có ai giữ một bản thì người đó chắc chắn là Hope. Và chỉ cần một tờ duy nhất là đủ để tôi chứng minh hành vi xuất bản phỉ báng."
+
+"Chắc hẳn cô ta cũng biết giữ lại nó là một việc ngu ngốc. Đó là lý do cô ta bảo người quản gia đốt đi."
+
+"Gã biên tập viên hẳn đã ngủ gật nên mới để lọt một mẩu tin như thế ngay từ đầu. Luật chống phỉ báng của Anh cực kỳ nghiêm ngặt, và sẽ chẳng kẻ nào được phép in những lời đó về tôi đâu!"
+
+Gloria và Nick bước xuống taxi trước cửa khách sạn. "Rất hân hạnh được làm ăn với ông," Nick nói.
+
+"Tôi cũng vậy, thưa cậu."
+
+
+
+
 
 
 
