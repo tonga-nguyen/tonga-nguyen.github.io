@@ -254,6 +254,84 @@ Gloria và Nick bước xuống taxi trước cửa khách sạn. "Rất hân h�
 
 "Tôi cũng vậy, thưa cậu."
 
+Nick đứng trên vỉa hè nhìn chiếc taxi lăn bánh đi. Suy cho cùng, vận may vẫn đứng về phía anh. Giờ thì giá mà anh có thể giải thích chuyện này cho Gloria hiểu...
+
+Trong thang máy, cô nói: "Anh vẫn luôn bảo với em là anh làm việc cho chính phủ."
+
+"Đôi khi thì đúng là vậy."
+
+"Bằng cách đi ăn trộm đồ à?"
+
+"Anh—" Cửa thang máy trượt mở ở tầng của họ và anh ngắt ngang cuộc trò chuyện. Eric Noble, người đàn ông của đài BBC, đang tựa lưng vào tường ngay cạnh cửa phòng họ, rõ ràng là đang đợi sẵn. "Sao anh tới đây nhanh thế?" Nick hỏi.
+
+"Tài xế taxi biết một đường tắt. Anh đã châm thuốc bằng bao diêm lấy từ chỗ này, nên tôi biết tìm cậu ở đâu. Những khách sạn do người Mỹ làm chủ lúc nào cũng có diêm miễn phí."
+
+"Đúng là một thám tử thực thụ!"
+
+"Đó là lý do tôi có mặt ở đây. Chúng ta vào trong nói chuyện được chứ?"
+
+Gloria rút chìa khóa ra mở cửa. Vừa bước vào trong, Nick liền hỏi: "Giờ thì rốt cuộc chuyện này là sao?"
+
+"Poland định kiện Hope tội phỉ báng, đúng không?"
+
+"Anh phải đi mà hỏi ông ta."
+
+"Hắn thực sự đã đầu độc vợ mình đấy, anh biết không."
+
+"Vậy thì hắn sẽ không thắng kiện được, đúng chứ?"
+
+"Luật chống phỉ báng ở đây rắc rối lắm. Đôi khi sự thật cũng không thể dùng làm lý lẽ bào chữa. Nhưng đó không phải vấn đề chính. Tôi là bạn thân của Hope và tôi muốn bảo vệ cô ấy. Tôi không muốn thấy cô ấy bị gã đê tiện Poland đó lôi vào một vụ kiện phỉ báng kéo dài."
+
+"Thế mà anh lại không hề báo động khi bắt gặp tôi ở chỗ két sắt của cô ấy."
+
+"Anh đâu có lấy thứ gì. Sau đó, khi tôi nhận ra chuyện gì đã xảy ra lúc vợ anh đánh lạc hướng sự chú ý của chúng tôi thì đã quá muộn. Poland cần tờ báo đó, và anh đã đánh cắp nó cho hắn."
+
+"Còn vợ hắn thì sao? Cô ấy bị đầu độc thật à?"
+
+Noble gật đầu. "Hai tháng trước. Cô ấy và Hope là đôi bạn rất thân nên cô ấy kể cho Hope nghe mọi chuyện. Poland muốn ly hôn để có thể cặp kè với một cô gái trẻ măng nào đó ở một trong các câu lạc bộ cờ bạc. Họ đã có những trận cãi vã tồi tệ về chuyện tiền bạc và Rena nhất quyết không đồng ý ly hôn. Rồi một buổi chiều nọ trong văn phòng của hắn, cô ấy uống một ly rượu có độc và qua đời. Cảnh sát kết luận đó chắc chắn là tự sát."
+
+"Tại sao?"
+
+"Bởi vì lúc đó cô ấy ở một mình. Poland đang tham dự một cuộc họp ở tầng trên, và chính bản thân tôi cũng có mặt trong cuộc họp đó để làm chứng. Cô ấy tự rót cho mình một ly rượu sherry từ bình đựng rượu đặt trong văn phòng của hắn. Cô thư ký nghe thấy tiếng động liền chạy vội vào thì thấy Rena đang hấp hối trên sàn nhà. Cảnh sát tìm thấy chất độc trong ly rượu chứ không có trong bình đựng. Không đời nào Poland có thể bỏ thuốc độc vào rượu trước khi nó được rót ra, và hắn vẫn đang ngồi trong cuộc họp với chúng tôi khi tin dữ báo tới."
+
+"Ấy vậy mà Hope vẫn buộc tội hắn."
+
+"Lẽ ra cô ấy không nên nói điều đó, và tờ London Free Press cũng không nên đăng tải nó. Nhưng cô ấy cảm thấy vô cùng bức xúc về chuyện này. Cô ấy hiểu Rena đủ rõ để loại trừ hoàn toàn khả năng tự sát, vì vậy cô ấy biết bằng cách nào đó Poland chắc chắn đã giết vợ mình. Nếu hắn không phải là người phụ trách phát hành phim ở đây cho nhà sản xuất của cô ấy, thì cô ấy đã chẳng bao giờ mời hắn tới dự tiệc tối nay. Lạ lùng thay, chính trong cuộc họp hai tháng trước, vào đúng buổi chiều Rena qua đời, chúng tôi đang bàn về việc phát sóng bộ phim '100 Minutes' trên đài BBC."
+
+"Kể cho tôi nghe chuyện gì đã xảy ra hôm đó đi."
+
+"Chà, hôm đó đi cùng tôi có vài đồng nghiệp, và bên Poland cũng có vài người. Cuộc họp được lên lịch vào lúc ba giờ, và chiếc đồng hồ treo tường đang điểm chuông báo giờ đúng lúc hắn bước qua cửa. Poland ngồi ở vị trí chủ tọa bàn họp và chúng tôi bắt đầu làm việc. Chỉ mới mười phút trôi qua thì cô thư ký của hắn gọi điện từ tầng dưới lên báo rằng Rena vừa gặp chuyện chẳng lành. Tôi đã đi xuống cùng hắn, nhưng khi chúng tôi tới nơi thì cô ấy đã tắt thở."
+
+"Hắn đã cưới cô gái ở sòng bài chưa?"
+
+"Chưa, nhưng tôi đoán hắn sẽ cưới sau một khoảng thời gian cho phải phép."
+
+"Được rồi," Nick nói. "Tôi đã nghe xong câu chuyện của anh. Giờ anh muốn gì ở tôi?"
+
+"Sự giúp đỡ của anh trong việc ngăn chặn vụ kiện này. Tôi muốn sáng mai anh tới gặp Felix Poland và thuyết phục hắn từ bỏ vụ kiện, nếu không tôi sẽ bảo Hope đệ đơn tố cáo anh tội đột nhập trộm cắp."
+
+Gloria vội vã chạy đến bên cạnh Nick. "Anh ấy không phải kẻ trộm!"
+
+"Lúc tôi bắt quả tang thì anh ta tỏ ra khá lành nghề đấy."
+
+Nick cân nhắc các khả năng. Anh tin chắc rằng cáo buộc đột nhập trộm cắp sẽ chẳng bao giờ đứng vững được, nhưng Hope Trennis là một người phụ nữ có tầm ảnh hưởng với nhiều mối quan hệ quyền thế. Anh không muốn bị kẹt lại ở nước Anh hàng tuần lễ hoặc lâu hơn nữa trong lúc chờ giải quyết đơn kiện. "Tôi sẽ đi gặp Poland," anh nói. "Đó là tất cả những gì tôi có thể hứa."
+
+"Sáng mai."
+
+"Đồng ý."
+
+"Và đừng có dại dột tìm cách lẻn trốn khỏi đất nước này."
+
+Khi chỉ còn lại hai người, Gloria nói: "Nicky, anh đã không thành thật với em."
+
+"Cứ đợi đến khi chuyện này kết thúc đã. Khi đó anh hứa sẽ kể cho em nghe tất cả."
+
+<p style="text-align: center;">✦ ✦ ✦</p>
+
+
+
+
+
 
 
 
