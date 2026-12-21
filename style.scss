@@ -300,35 +300,34 @@ footer {
   border-radius: 6px; /* Bo nhẹ 4 góc cho mềm mại */
 }
 
-/* --- GIAO DIỆN ĐỌC SÁCH VĂN HỌC --- */
+/* --- GIAO DIỆN ĐỌC SÁCH (SITKA SMALL) --- */
 @import url('https://googleapis.com');
 
 body {
   background-color: #faf8f5; /* Màu nền giấy kem dịu mắt */
-  color: #2c2a29; /* Màu chữ xám than mềm mại, không gắt mắt */
-  font-family: 'Lora', Georgia, serif; /* Phông chữ văn học có chân */
-  font-size: 19px; /* Cỡ chữ to rõ dễ đọc */
-  line-height: 1.8; /* Khoảng cách dòng thoáng đãng */
+  color: #2c2a29; /* Màu chữ xám than mềm mại */
+  font-family: 'Sitka Small', 'Sitka Text', 'Newsreader', 'Times New Roman', serif;
+  font-size: 18px; /* Cỡ chữ vừa vặn cho Sitka Small */
+  line-height: 1.8;
 }
 
 .wrapper-masthead {
-  background-color: #f3efe6; /* Màu nền thanh tiêu đề trên cùng đậm hơn một chút */
+  background-color: #f3efe6;
   border-bottom: 1px solid #e5dec9;
   margin-bottom: 30px;
 }
 
-.site-name, .site-description, nav {
-  font-family: 'Lora', Georgia, serif;
+.site-name, .site-description, nav, .post h1, .posts > .post h1 {
+  font-family: 'Sitka Small', 'Sitka Text', 'Newsreader', 'Times New Roman', serif;
 }
 
 .post h1, .posts > .post h1 {
   color: #1a1817;
-  font-family: 'Lora', Georgia, serif;
   font-weight: 600;
 }
 
 .entry p {
-  text-align: justify; /* Căn đều hai bên lề vuông vức giống sách in */
+  text-align: justify;
   margin-bottom: 1.2em;
 }
 
@@ -339,4 +338,3 @@ blockquote {
   font-style: italic;
   color: #4a4540;
 }
-
