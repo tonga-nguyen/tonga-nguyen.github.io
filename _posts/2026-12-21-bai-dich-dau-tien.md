@@ -1,6 +1,7 @@
 ---
 layout: post
-title: Tay trộm quý tộc 
+title: <p align="center">Tay trộm quý tộc</p>
+ 
 ---
 
 Tại tầng cao nhất của câu lạc bộ Playboy ở London, Nick Velvet đẩy một chồng phỉnh qua mặt bàn roulette phủ nỉ xanh và chờ cô chia bài tóc vàng lanh lợi với đôi chân dài cùng hàm răng trắng đều quay bánh xe.
@@ -15,7 +16,16 @@ Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân
 
 "Tôi cũng nghĩ vậy," người đàn ông mỉm cười đáp. Đôi mắt ông sâu thẳm và sắc sảo, dù những nếp nhăn quanh khóe mắt tố cáo ông đã ngoài năm mươi. "Cậu thấy tên tôi trên đó rồi đấy. Chúng ta nói chuyện làm ăn một chút được chứ?"
 
+<p align="center">Giữa dòngChương 1: Đêm dạ tiệc</p>
 
+<p align="center"><i>giữa dòng, in nghiêng."</i></p>
+
+<div align="center">
+Trăng soi bóng nước hồ thu,<br>
+Gió đưa hương cốm mịt mù sương bay.<br>
+Người đi từ độ chia tay,<br>
+Còn vương chút nhớ vơi đầy năm canh.
+</div>
 
 
 Nhấn Enter hai lần (để trống 1 dòng trắng ở giữa) để tách đoạn văn cho dễ đọc.
