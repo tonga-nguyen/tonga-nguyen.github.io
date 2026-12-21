@@ -9,5 +9,13 @@ Tại tầng cao nhất của câu lạc bộ Playboy ở London, Nick Velvet đ
 
 "Anh linh cảm ô đen sắp về rồi."
 
+Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân tán bởi một người đàn ông đậm người đứng bên phải. Ông ta dúi thứ gì đó vào tay anh. Nick cúi xuống nhìn và nhận ra đó là một tấm séc do một ngân hàng tại London phát hành, trị giá xấp xỉ hai mươi nghìn đô la Mỹ. Tấm séc ghi tên người thụ hưởng là Nick Velvet và có chữ ký của một người tên Felix Poland.
+
+"Thứ này giá trị hơn danh thiếp," Nick nhận xét.
+
+"Tôi cũng nghĩ vậy," người đàn ông mỉm cười đáp. Đôi mắt ông sâu thẳm và sắc sảo, dù những nếp nhăn quanh khóe mắt tố cáo ông đã ngoài năm mươi. "Cậu thấy tên tôi trên đó rồi đấy. Chúng ta nói chuyện làm ăn một chút được chứ?"
+
+
+
 
 Nhấn Enter hai lần (để trống 1 dòng trắng ở giữa) để tách đoạn văn cho dễ đọc.
