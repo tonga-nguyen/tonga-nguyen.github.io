@@ -16,32 +16,4 @@ Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân
 
 "Tôi cũng nghĩ vậy," người đàn ông mỉm cười đáp. Đôi mắt ông sâu thẳm và sắc sảo, dù những nếp nhăn quanh khóe mắt tố cáo ông đã ngoài năm mươi. "Cậu thấy tên tôi trên đó rồi đấy. Chúng ta nói chuyện làm ăn một chút được chứ?"
 
-<!-- 
 
-Bạn đặt nội dung muốn giấu vào giữa <!-- và --> ở bất kỳ vị trí nào trong bài (trên đầu, giữa truyện hoặc cuối bài
-
-GHI CHÚ RIÊNG CỦA NGƯỜI DỊCH (Độc giả sẽ không thấy phần này):
-- Link bản gốc: https://...
-- Từ vựng cần tra lại: "gentleman thief" -> Tay trộm quý tộc
-- Tiến độ: Đã dịch xong phần mở đầu, cần rà lại câu thoại đoạn 3.
-
-
-
-
-<p align="center">Giữa dòng</p>
-
-<p align="center"><i>giữa dòng, in nghiêng."</i></p>
-
-<div align="center">
-Bạn dùng cặp thẻ <div align="center"> và </div>, kết hợp thêm thẻ <br> ở cuối mỗi câu thơ để xuống dòng ngay lập tức mà không bị cách khoảng quá xa:
-  
-Trăng soi bóng nước hồ thu,<br>
-Gió đưa hương cốm mịt mù sương bay.<br>
-Người đi từ độ chia tay,<br>
-Còn vương chút nhớ vơi đầy năm canh.
-</div>
-
-
-Nhấn Enter hai lần (để trống 1 dòng trắng ở giữa) để tách đoạn văn cho dễ đọc.
-
--->
