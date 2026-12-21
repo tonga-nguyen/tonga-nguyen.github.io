@@ -30,6 +30,7 @@ Nick đã từng đến London và anh rất thích đưa Gloria đi ngắm cả
 <p style="text-align: center;">✦ ✦ ✦</p>
 
 "Sao ông biết tên tôi?" Nick hỏi khi anh và Poland đã ngồi ổn định tại một chiếc bàn ở góc khu vực chờ.
+
 "Tôi có mạng lưới quan hệ khắp London. Có người báo với tôi rằng cậu đang ở đây, và cậu chính là người tôi cần." Ông ấy nhấp một ngụm đồ uống rồi nói thêm, "Tấm séc hoàn toàn có giá trị thanh toán đấy, nếu cậu còn băn khoăn."
 
 "Đó là mức phí thông thường của tôi, hẳn ông cũng biết," Nick nói. "Thứ duy nhất không bị ảnh hưởng bởi lạm phát. Nhưng tôi chỉ đánh cắp những thứ vô giá trị – tuyệt đối không bao giờ là tiền bạc, trang sức hay các tác phẩm nghệ thuật."
@@ -47,6 +48,7 @@ Nick đã từng đến London và anh rất thích đưa Gloria đi ngắm cả
 "Chẳng lẽ cô ấy không nghi ngờ sao?"
 
 "Không, không đâu, bữa tiệc tối nay là để cùng xem bộ phim '100 Minutes' của cô ấy phát sóng trên truyền hình BBC. Năm ngoái tôi đã phát hành bộ phim này ra các rạp chiếu ở Anh nên cô ấy hẳn cũng mặc định là tôi sẽ dẫn theo khách. Cô ấy sẽ rất vui khi gặp những người đồng hương Mỹ của mình – thực sự là vui hơn nhiều so với việc gặp tôi. Mối quan hệ giữa chúng tôi dạo này không được nồng ấm cho lắm."
+
 "Nhưng ông vẫn sẽ đến dự tiệc của cô ấy chứ?"
 
 "Như tôi đã nói, tôi được mời từ nhiều tuần trước, trước khi chúng tôi xảy ra bất hòa."
@@ -96,6 +98,7 @@ Nick, người từng đặt chân vào bên trong Cung điện Buckingham, tỏ
 "Thực ra, tôi là—"
 
 "Cậu ấy là một người bạn từ Mỹ sang," Felix Poland đỡ lời. "Nick Velvet. Còn đây là Gloria, vợ cậu ấy."
+
 Gloria đã quá quen với kiểu giới thiệu đó nên chẳng hề biến sắc. Cô đang mải mê đắm chìm trong dung nhan của Hope Trennis ở khoảng cách chỉ chừng ba bước chân. Nick cũng phải công nhận cô ta là một người phụ nữ xinh đẹp – trông có lẽ đứng tuổi hơn đôi chút so với trên màn ảnh, nhưng sức quyến rũ thì không hề suy giảm. Ngay cả khi cô quay sang Poland buông một câu cộc lốc: "Tôi không ngờ lại thấy ông ở đây," trong lời nói cũng không lộ vẻ cay nghiệt nào đáng kể. Bất kể chuyện gì từng xảy ra giữa hai người, cô cũng sẽ không để nó làm xáo trộn sự điềm tĩnh của mình trong đêm nay.
 
 "Tôi vẫn được mời chứ?" Poland mỉm cười hỏi cô.
@@ -106,18 +109,20 @@ Gloria đã quá quen với kiểu giới thiệu đó nên chẳng hề biến 
 
 Nick cảm thấy mình hơi giống tay trộm quý tộc trong những cuốn truyện cũ về nhân vật Raffles. Liếc nhìn những chuỗi vòng cổ và nhẫn kim cương lấp lánh trên người các quý bà, anh phải tự nhắc nhở bản thân rằng mình tới đây để đánh cắp một thứ chẳng hề giá trị hơn tờ báo ngày hôm qua.
 
-Hope Trennis dẫn họ tới chỗ một người đàn ông mảnh khảnh đeo kính kiểu thời thượng với mái tóc đen dài phủ kín tai. "Đây là bạn tôi, Eric Noble bên đài BBC. Cậu biết Felix rồi đấy, Eric, còn đây là Nick Velvet cùng vợ anh ấy, Gloria, mới từ Mỹ sang."
+Hope Trennis dẫn họ tới chỗ một người đàn ông mảnh khảnh đeo kính kiểu thời thượng với mái tóc đen dài phủ kín tai. "Đây là bạn tôi, Eric Noble bên đài BBC.Eric, Cậu biết Felix rồi đấy, còn đây là Nick Velvet cùng vợ anh ấy, Gloria, mới từ Mỹ sang."
 
 Họ bắt tay nhau một lượt rồi Hope vội vã lướt đi chào những vị khách đến muộn. "Đây là lần đầu anh tới đây à?" Noble hỏi Nick. Chắc hẳn đó là câu mở đầu xã giao quen thuộc của ông ta dành cho du khách Mỹ.
 
 "Không, tôi từng sang đây hồi năm '71 rồi." Nick châm một trong những điếu thuốc hiếm hoi mà anh tự nuông chiều bản thân hút trong kỳ nghỉ này, phớt lờ vẻ mặt nhăn nhó của Gloria.
-"Cậu sẽ thấy nhiều thứ đã thay đổi kể từ hồi đó đấy." Noble hất hàm về phía chiếc tivi màu. "Tôi đoán là cậu đã xem bộ phim này rồi chứ?"
+
+"Anh sẽ thấy nhiều thứ đã thay đổi kể từ hồi đó đấy." Noble hất hàm về phía chiếc tivi màu. "Tôi đoán là anh đã xem bộ phim này rồi chứ?"
 
 Nick gật đầu. "Chúng tôi đã xem hồi ở Mỹ."
 
 "Tôi là người hâm mộ cuồng nhiệt của Hope đấy," Gloria góp lời.
 
 Nick để cô đứng trò chuyện với Eric Noble, còn mình kéo Poland sang một bên. "Tôi nên tìm ở đâu trước? Ông có nhắc tới một chiếc két sắt trong phòng làm việc. Hay tôi nên kiểm tra các thùng rác trước?"
+
 Vị thân chủ của anh khịt mũi. "Học lỏm từ ngữ kiểu Anh của chúng tôi nhanh thế à, Velvet? Không, khả năng cao là nó nằm trong két sắt, hoặc đâu đó khác trong phòng làm việc của cô ấy. Tôi chắc chắn sáng hôm qua một cây bút chuyên mục của tờ báo đã gửi cho cô ấy một tờ, và tôi không nghĩ cô ấy tiêu hủy nó sớm vậy đâu. Nhưng hãy cẩn thận đấy. Nếu cô ấy phát hiện ra cậu đang nhắm tới nó, cô ấy có thể đốt phăng nó ngay lập tức."
 
 "Đừng lo."
@@ -188,11 +193,11 @@ Gloria tiến lại chỗ họ với một đĩa thức ăn. "Anh nên xếp hà
 
 "Anh không nghĩ Hope Trennis lại để thiếu thức ăn đâu," anh nói, nhưng dù sao cũng nhập bọn xếp hàng cùng Noble.
 
-"Tôi mách cho cậu một mẹo cho lần sau nhé," Noble nói. "Một điểm kỳ lạ về mặt kỹ thuật trong hệ thống phát sóng truyền hình của Anh khiến tốc độ chiếu phim bị đẩy nhanh lên một cách khó nhận ra. Một bộ phim dài hai mươi lăm phút sẽ hụt mất một phút khi chiếu trên tivi của chúng tôi. Và bộ phim '100 Minutes' của Hope chiếu ở đây chỉ gói gọn trong chín mươi sáu phút nhanh gọn thôi."
+"Tôi mách cho anh một mẹo cho lần sau nhé," Noble nói. "Một điểm kỳ lạ về mặt kỹ thuật trong hệ thống phát sóng truyền hình của Anh khiến tốc độ chiếu phim bị đẩy nhanh lên một cách khó nhận ra. Một bộ phim dài hai mươi lăm phút sẽ hụt mất một phút khi chiếu trên tivi của chúng tôi. Và bộ phim '100 Minutes' của Hope chiếu ở đây chỉ gói gọn trong chín mươi sáu phút nhanh gọn thôi."
 
 "Vậy là các anh không cắt xén gì cả."
 
-"Ồ, không. Cậu đã xem trọn vẹn đấy. Hay đúng hơn là cậu đã có thể xem trọn vẹn nếu không bận phá két sắt của Hope."
+"Ồ, không. Anh đã xem trọn vẹn đấy. Hay đúng hơn là cậu đã có thể xem trọn vẹn nếu không bận phá két sắt của Hope."
 
 Nick lấy một đĩa thức ăn, lòng đầy chán nản. Anh vừa bị gã này bắt quả tang tại trận rồi buông lời chế giễu, mà rốt cuộc vẫn chẳng biết tờ báo nằm ở đâu.
 
@@ -220,7 +225,7 @@ Anh quay lại đứng cạnh Gloria trong lúc người quản gia và cô hầ
 
 Họ ra về ngay sau đó, đích thân Hope Trennis tiễn họ ra tận cửa. Cô ta có vẻ nghi ngờ điều gì đó, nhưng không chắc chắn là chuyện gì. "Tôi hy vọng mọi người đã có một buổi tối vui vẻ," cô nói.
 
-"Một buổi tối vô cùng sinh lời," Felix Poland quả quyết với cô. "Cô sẽ sớm nhận được tin từ tôi."
+"Một buổi tối vô cùng lời lãi," Felix Poland quả quyết với cô. "Cô sẽ sớm nhận được tin từ tôi."
 
 Nữ diễn viên nở một nụ cười nhạt. "Tôi mong là không quá sớm."
 
