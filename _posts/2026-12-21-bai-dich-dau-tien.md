@@ -16,7 +16,7 @@ Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân
 
 "Tôi cũng nghĩ vậy," người đàn ông mỉm cười đáp. Đôi mắt ông sâu thẳm và sắc sảo, dù những nếp nhăn quanh khóe mắt tố cáo ông đã ngoài năm mươi. "Cậu thấy tên tôi trên đó rồi đấy. Chúng ta nói chuyện làm ăn một chút được chứ?"
 
-<p align="center">Giữa dòngChương 1: Đêm dạ tiệc</p>
+<p align="center">Giữa dòng</p>
 
 <p align="center"><i>giữa dòng, in nghiêng."</i></p>
 
