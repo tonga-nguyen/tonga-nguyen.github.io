@@ -27,7 +27,7 @@ Thực ra, vận may của họ đã rất suôn sẻ kể từ ba ngày trướ
 
 Nick đã từng đến London và anh rất thích đưa Gloria đi ngắm cảnh, đặc biệt là những nơi như Cung điện Buckingham và Sở thú Regents Park, vốn từng xuất hiện trong một phi vụ trước đó của anh. Ngay khi vừa đến, họ đã đăng ký thành viên tại một vài sòng bạc, và tuân thủ quy định chờ đợi hai ngày trước khi được phép vào chơi. Cuối cùng thì đây là đêm đánh bạc đầu tiên của họ, và xét theo tấm séc bất ngờ từ Felix Poland, chuỗi vận may của họ vẫn còn đang tiếp diễn.
 
-<p align="center">      \*\*\*    </p>
+<p style="text-align: center;">✦ ✦ ✦</p>
 
 "Sao ông biết tên tôi?" Nick hỏi khi anh và Poland đã ngồi ổn định tại một chiếc bàn ở góc khu vực chờ.
 "Tôi có mạng lưới quan hệ khắp London. Có người báo với tôi rằng cậu đang ở đây, và cậu chính là người tôi cần." Ông ấy nhấp một ngụm đồ uống rồi nói thêm, "Tấm séc hoàn toàn có giá trị thanh toán đấy, nếu cậu còn băn khoăn."
@@ -81,7 +81,8 @@ Nick quay lại bàn roulette, nơi anh thấy Gloria đang có một chồng ph
 
 Trong lúc đổi phỉnh lấy tiền, Nick hy vọng vận may của họ sẽ tiếp tục kéo dài suốt đêm nay.
 
-<p align="center">      \*\*\*    </p>
+<p style="text-align: center;">✦ ✦ ✦</p>
+
 
 
 
