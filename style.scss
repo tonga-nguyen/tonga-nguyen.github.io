@@ -300,3 +300,43 @@ footer {
   border-radius: 6px; /* Bo nhẹ 4 góc cho mềm mại */
 }
 
+/* --- GIAO DIỆN ĐỌC SÁCH VĂN HỌC --- */
+@import url('https://googleapis.com');
+
+body {
+  background-color: #faf8f5; /* Màu nền giấy kem dịu mắt */
+  color: #2c2a29; /* Màu chữ xám than mềm mại, không gắt mắt */
+  font-family: 'Lora', Georgia, serif; /* Phông chữ văn học có chân */
+  font-size: 19px; /* Cỡ chữ to rõ dễ đọc */
+  line-height: 1.8; /* Khoảng cách dòng thoáng đãng */
+}
+
+.wrapper-masthead {
+  background-color: #f3efe6; /* Màu nền thanh tiêu đề trên cùng đậm hơn một chút */
+  border-bottom: 1px solid #e5dec9;
+  margin-bottom: 30px;
+}
+
+.site-name, .site-description, nav {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.post h1, .posts > .post h1 {
+  color: #1a1817;
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 600;
+}
+
+.entry p {
+  text-align: justify; /* Căn đều hai bên lề vuông vức giống sách in */
+  margin-bottom: 1.2em;
+}
+
+blockquote {
+  border-left: 3px solid #8c7a6b;
+  background-color: #f4f0e8;
+  padding: 12px 20px;
+  font-style: italic;
+  color: #4a4540;
+}
+
