@@ -287,3 +287,16 @@ footer {
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+/* --- HIỂN THỊ NGUYÊN DÁNG ẢNH CHỮ NHẬT --- */
+.site-avatar {
+  width: auto;
+  height: 120px; /* Chỉ chỉnh chiều cao, chiều rộng tự tính theo tỷ lệ ảnh */
+}
+
+.site-avatar img {
+  width: auto;
+  height: 100%;
+  border-radius: 6px; /* Bo nhẹ 4 góc cho mềm mại */
+}
+
