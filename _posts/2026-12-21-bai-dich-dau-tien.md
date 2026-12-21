@@ -264,7 +264,7 @@ Trong thang máy, cô nói: "Anh vẫn luôn bảo với em là anh làm việc 
 
 "Anh—" Cửa thang máy trượt mở ở tầng của họ và anh ngắt ngang cuộc trò chuyện. Eric Noble, người đàn ông của đài BBC, đang tựa lưng vào tường ngay cạnh cửa phòng họ, rõ ràng là đang đợi sẵn. "Sao anh tới đây nhanh thế?" Nick hỏi.
 
-"Tài xế taxi biết một đường tắt. Anh đã châm thuốc bằng bao diêm lấy từ chỗ này, nên tôi biết tìm cậu ở đâu. Những khách sạn do người Mỹ làm chủ lúc nào cũng có diêm miễn phí."
+"Tài xế taxi biết một đường tắt. Anh đã châm thuốc bằng bao diêm lấy từ chỗ này, nên tôi biết tìm  ở đâu. Những khách sạn do người Mỹ làm chủ lúc nào cũng có diêm miễn phí."
 
 "Đúng là một thám tử thực thụ!"
 
@@ -278,7 +278,7 @@ Gloria rút chìa khóa ra mở cửa. Vừa bước vào trong, Nick liền h�
 
 "Hắn thực sự đã đầu độc vợ mình đấy, anh biết không."
 
-"Vậy thì hắn sẽ không thắng kiện được, đúng chứ?"
+"Vậy thì ông  sẽ không thắng kiện được, đúng chứ?"
 
 "Luật chống phỉ báng ở đây rắc rối lắm. Đôi khi sự thật cũng không thể dùng làm lý lẽ bào chữa. Nhưng đó không phải vấn đề chính. Tôi là bạn thân của Hope và tôi muốn bảo vệ cô ấy. Tôi không muốn thấy cô ấy bị gã đê tiện Poland đó lôi vào một vụ kiện phỉ báng kéo dài."
 
