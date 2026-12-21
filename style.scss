@@ -300,15 +300,15 @@ footer {
   border-radius: 6px; /* Bo nhẹ 4 góc cho mềm mại */
 }
 
-/* --- GIAO DIỆN ĐỌC SÁCH (SITKA SMALL) --- */
+/* --- GIAO DIỆN ĐỌC SÁCH (CHỮ TO ĐẬM - SITKA SMALL) --- */
 @import url('https://googleapis.com');
 
 body {
-  background-color: #faf8f5; /* Màu nền giấy kem dịu mắt */
-  color: #2c2a29; /* Màu chữ xám than mềm mại */
+  background-color: #faf8f5; /* Giữ nguyên màu nền giấy kem dịu mắt */
+  color: #0d0d0d; /* Màu đen mực in đậm nét, rõ ràng */
   font-family: 'Sitka Small', 'Sitka Text', 'Newsreader', 'Times New Roman', serif;
-  font-size: 18px; /* Cỡ chữ vừa vặn cho Sitka Small */
-  line-height: 1.8;
+  font-size: 26px; /* Cỡ chữ to hơn gấp rưỡi (tăng từ 18px lên 26px) */
+  line-height: 1.75; /* Khoảng cách dòng vừa vặn cho chữ cỡ lớn */
 }
 
 .wrapper-masthead {
@@ -319,11 +319,12 @@ body {
 
 .site-name, .site-description, nav, .post h1, .posts > .post h1 {
   font-family: 'Sitka Small', 'Sitka Text', 'Newsreader', 'Times New Roman', serif;
+  color: #000000; /* Tiêu đề đen tuyền sắc nét */
 }
 
 .post h1, .posts > .post h1 {
-  color: #1a1817;
   font-weight: 600;
+  font-size: 36px; /* Tiêu đề bài viết to tương xứng với nội dung */
 }
 
 .entry p {
@@ -332,9 +333,9 @@ body {
 }
 
 blockquote {
-  border-left: 3px solid #8c7a6b;
+  border-left: 4px solid #5c4d3c;
   background-color: #f4f0e8;
-  padding: 12px 20px;
+  padding: 14px 22px;
   font-style: italic;
-  color: #4a4540;
+  color: #1a1817;
 }
