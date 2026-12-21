@@ -21,6 +21,7 @@ Nhưng ngay khi cô gái vừa quay bánh xe, sự chú ý của Nick bị phân
 <p align="center"><i>giữa dòng, in nghiêng."</i></p>
 
 <div align="center">
+ Bạn dùng cặp thẻ <div align="center"> và </div>, kết hợp thêm thẻ <br> ở cuối mỗi câu thơ để xuống dòng ngay lập tức mà không bị cách khoảng quá xa:
 Trăng soi bóng nước hồ thu,<br>
 Gió đưa hương cốm mịt mù sương bay.<br>
 Người đi từ độ chia tay,<br>
