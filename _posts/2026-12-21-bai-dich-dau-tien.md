@@ -328,6 +328,109 @@ Khi chỉ còn lại hai người, Gloria nói: "Nicky, anh đã không thành t
 
 <p style="text-align: center;">✦ ✦ ✦</p>
 
+Buổi sáng, Nick tìm đến văn phòng của Felix Poland. Anh có mặt ở đó vào lúc hơn mười giờ một chút, dừng lại đủ thời gian để rút tiền từ tấm séc của Poland và đổi sang tiền đô để chuyển vào ngân hàng của mình ở New York. Văn phòng phát hành phim chiếm trọn hai tầng của một trong những tòa nhà mới xây ở London. Anh bắt gặp Poland ở tầng dưới, đang kiểm tra bản dàn trang quảng cáo cho một bộ phim Mỹ mới sắp công chiếu tại Quảng trường Leicester. Người đàn ông đậm người tỏ vẻ bực bội khi thấy anh quay lại và xua cô thư ký vội vã rời khỏi phòng.
+
+"Công việc của chúng ta đã kêt thúc từ tối qua rồi, Velvet. Cậu chẳng có lý do gì để tới đây cả."
+
+Nick đưa mắt nhìn quanh văn phòng, thu vào tầm mắt những tấm ốp tường bằng gỗ đắt tiền và quầy bar nhỏ nơi đặt vài chiếc bình đựng rượu. Đó hẳn là nơi Rena Poland đã rót ly rượu sherry cuối cùng của đời mình. "Tôi đang gặp chút rắc rối," Nick nói. "Eric Noble đã bắt tôi tại trận. Anh ta dọa sẽ cho người bắt giữ tôi nếu ông tiến hành vụ kiện đó."
+
+Felix Poland đan hai bàn tay đặt trước mặt trên bàn làm việc. "Tôi cho rằng đó là rủi ro nghề nghiệp của cậu. Tôi khó lòng giúp gì được cho cậu."
+
+"Noble nghĩ ông thực sự đã đầu độc vợ mình."
+
+"Tôi phải là thằng ngu mới lôi chuyện này ra tòa nếu tôi đã làm thế, đúng không?"
+
+"Một kẻ khôn ngoan sẽ làm vậy. Hoặc một kẻ nghĩ rằng pháp luật không thể chạm tới mình."
+
+"Sở cảnh sát Scotland Yard đã điều tra vụ án và hoàn toàn minh oan cho tôi không chút nghi ngờ. Không một ai – dù là Hope Trennis, Eric Noble hay Nick Velvet – được phép nói khác đi. Nếu kẻ nào dám làm vậy, tôi sẽ kiện từng người một đòi bồi thường một triệu bảng. Rõ chưa?"
+
+"Chắc chắn rồi. Nhưng tôi đang băn khoăn về hoàn cảnh chính xác dẫn đến cái chết của vợ ông."
+
+Poland sốt ruột nhấn mạnh nút gọi trên bàn làm việc. Khi cô thư ký tóc đen xuất hiện, ông ta bảo cô: "Cô hãy thuật lại lời khai của mình về cái chết của vợ tôi đi, được không Carol? Ông Velvet đây đang rất tò mò."
+
+Cô liếc nhìn Nick, có lẽ đang tự hỏi liệu anh có phải người của cảnh sát không, rồi bắt đầu kể: "Vợ ông tới ngay trước lúc ba giờ, đúng lúc ông chuẩn bị lên lầu họp. Bà ấy nói sẽ ngồi đợi trong văn phòng của ông. Lúc đó tôi đang ở văn phòng ngoài cùng với hai cô gái khác, nhét thư vào phong bì để gửi cho các chủ rạp chiếu phim. Tất cả chúng tôi đều nhớ rõ ông bước ra khỏi văn phòng ngoài và đi về phía thang máy đúng lúc đồng hồ điểm ba tiếng. Khoảng năm phút sau, chúng tôi nghe thấy một tiếng hổn hển hoặc tiếng kêu phát ra từ bên trong này, nên tất cả cùng chạy vào. Bà Poland đang nằm trên sàn, rõ ràng là vô cùng đau đớn. Tôi gọi điện cho một bác sĩ ở một trong các tầng dưới rồi gọi báo cho ông ở phòng họp tầng trên. Nhưng bà ấy đã tắt thở trước khi bác sĩ và ông kịp xuống tới đây."
+
+"Thuốc độc nằm trong ly rượu sherry của bà ấy à?" Nick hỏi.
+
+Carol gật đầu. "Chắc chắn là bà ấy đã tự bỏ thuốc vào đó. Tôi vừa mới rửa sạch toàn bộ số ly và rót đầy bình từ một chai rượu mới khui. Không hề có chút thuốc độc nào ở bất cứ đâu ngoài chiếc ly của bà ấy."
+
+"Và ở trong người bà Poland nữa," Nick nói thêm.
+
+"Vâng, đúng vậy."
+
+"Hài lòng chưa?" Poland hỏi Nick.
+
+"Có thể ông đã rót sẵn một ly rượu sherry để lại cho bà ấy."
+
+"Nhưng tôi không làm thế. Carol và mấy cô gái kia liên tục ra vào văn phòng để gom thư từ. Họ đã xác nhận rằng tất cả các ly đều trống trơn khi tôi rời đi."
+
+"Chiếc bình đựng rượu có thể đã bị tẩm độc, và sau đó một chiếc bình thứ hai không có độc được tráo vào."
+
+"Một lần nữa – không hề. Cả Carol, tôi hay bất kỳ ai khác đều không ở một mình trong văn phòng này sau vụ đầu độc. Và cảnh sát đã thu giữ chiếc bình mang đi ngay lập tức. Không có chiếc bình thứ hai, cũng chẳng có chai rượu nào cất giấu cả."
+
+"Tôi đi ra ngoài được chưa ạ?" Carol hỏi, vẻ mặt không thoải mái. "Tôi đã phải lặp đi lặp lại chuyện này quá nhiều lần rồi."
+
+Felix Poland gật đầu. Khi chỉ còn lại hai người trong phòng, ông ta hỏi: "Thỏa mãn chưa, Velvet?"
+
+"Tôi đoán là mình đành phải vậy thôi."
+
+"Rena suy sụp vì tôi muốn ly hôn. Tôi chưa bao giờ phủ nhận điều đó. Bà ấy tới đây đúng lúc tôi sắp đi họp, đi vào văn phòng riêng của tôi, tự rót cho mình một ít rượu sherry rồi pha vào đó một loại độc dược tác dụng cực nhanh. Tôi cho rằng ý nghĩ tự kết liễu đời mình ngay trong văn phòng của tôi đã hấp dẫn bà ấy."
+
+Tiếng chuông điện nội bộ vang lên và giọng Carol cất tiếng: "Các quý ông bên đài Thames Television đã tới cho cuộc họp lúc mười một giờ ạ."
+
+"Tôi sẽ ra gặp họ ngay," Poland nói. Ông ta đứng dậy. "Cậu có thể đi ra bằng lối này, Velvet. Cậu hiểu rõ rồi chứ? Mối quan hệ làm ăn của chúng ta đã chấm dứt. Hãy bắt chuyến bay sớm nhất mà về nhà đi."
+
+Đúng lúc chiếc đồng hồ treo tường điểm chuông, Nick thấy mình bị tống khéo thật nhanh ra một cánh cửa phía sau. Anh đứng tần ngần một lát ngoài hành lang, rồi thở dài và rảo bước về phía thang máy. Đã đến lúc quay trở lại căn nhà phố của Hope Trennis.
+
+<p style="text-align: center;">✦ ✦ ✦</p>
+
+Dù đã gần trưa khi anh tới nơi, nữ diễn viên vẫn tiếp đón anh trong bộ áo choàng mặc nhà. Đám gia nhân từ tối hôm trước vẫn đang tất bật dọn dẹp sau bữa tiệc, đánh bóng bộ đồ bạc và hút bụi thảm. "Thật là một niềm vui bất ngờ, thưa anh Velvet," Hope Trennis nói. "Mời anh ngồi. Tất nhiên là Eric đã liên lạc với tôi rồi. Anh thật kém may mắn khi bị bắt quả tang."
+
+Nick mỉm cười. "Tôi không bị bắt, chỉ bị phát hiện thôi. Có sự khác biệt đấy. Vào giờ này ngày mai, tôi sẽ trên máy bay trở về Mỹ rồi."
+
+Vẻ mặt cô đanh lại trước lời nói của anh. "Tôi tưởng Eric đã nói rõ tình thế của anh rồi chứ. Anh đã thuyết phục được Felix Poland từ bỏ đe dọa kiện tụng chưa?"
+
+"Chưa."
+
+"Vậy thì tôi e rằng anh sẽ bị khởi tố tội đột nhập trộm cắp đấy, anh Velvet ạ."
+
+"Trộm cái gì cơ – một tờ báo cũ ngày hôm trước à?"
+
+"Eric đã nhìn thấy tay anh đang thò vào két sắt của tôi."
+
+Nick gật đầu. "Bởi vì bộ phim của cô khi chiếu trên truyền hình Anh bị rút ngắn đi bốn phút. Chỉ vài phút thôi cũng có thể tạo nên một sự khác biệt lớn."
+
+"Nó có thể tạo ra sự khác biệt lớn cho anh đấy, anh Velvet. Tôi có rất nhiều bạn bè ở Sở cảnh sát Scotland Yard."
+
+"Tôi rất vui khi nghe điều đó, bởi vì tôi muốn cô tới gặp họ."
+
+"Với đơn tố cáo chống lại anh à?"
+
+"Không – với bằng chứng mới chống lại Felix Poland trong cái chết của vợ hắn. Cách phòng thủ hoàn hảo nhất của cô là chuyển sang tấn công. Hãy chứng minh rằng hắn đã đầu độc vợ mình, khi đó hắn sẽ chẳng còn tâm trí đâu mà đi kiện cô nữa."
+
+"Và tôi phải làm điều đó bằng cách nào?"
+
+"Như tôi đã chỉ ra, vài phút thôi cũng có thể tạo nên một sự khác biệt lớn – vài phút ngắn hơn khi bộ phim của cô phát sóng trên truyền hình Anh, hay sự chênh lệch vài phút giữa hai chiếc đồng hồ. Tôi chưa kiểm tra lời khai thực tế về thời điểm Rena Poland bị đầu độc, nhưng nếu Scotland Yard xem xét lại hồ sơ, họ sẽ phát hiện ra một điểm bất nhất vô cùng quan trọng.
+
+"Theo lời cô thư ký của hắn, Felix Poland rời khỏi văn phòng đúng lúc đồng hồ đang điểm ba tiếng chuông. Còn Eric Noble lại kể với tôi rằng Poland bước vào cuộc họp ở tầng trên đúng lúc đồng hồ đang điểm chuông ba giờ. Hắn khó lòng có thể đi thang máy lên trên và bước vào căn phòng tầng trên chỉ trong vòng hai hoặc ba giây. Không, một trong hai chiếc đồng hồ đó chắc chắn đã chạy sai vài phút. Và nhiều khả năng nhất đó là chiếc đồng hồ của Poland, bởi vì Noble nhớ rõ mình đã đối chiếu đồng hồ đeo tay với chiếc đồng hồ trong phòng họp.
+
+"Mà nếu chiếc đồng hồ trong văn phòng của Poland chỉ chạy nhanh hơn vài phút thôi, điều đó sẽ đập tan bằng chứng ngoại phạm của hắn. Hắn hoàn toàn có thể rời khỏi văn phòng, đi về phía thang máy, rồi quay ngoắt lại và lẻn vào văn phòng riêng qua cánh cửa sau ở cuối hành lang. Lấy cớ là bỏ quên thứ gì đó, hắn có thể nói đôi ba câu với vợ, rót cho bà ấy một ly rượu sherry, rồi đi ngược ra chính cánh cửa sau đó. Sau đó mới đi lên tầng trên. Tổng thời gian trôi qua chỉ mất hai hoặc ba phút."
+
+"Mọi chuyện hoàn toàn có thể đã diễn ra như vậy," Hope nói, đôi mắt cô sáng rực lên.
+
+"Lời khai về tiếng chuông đồng hồ sẽ chỉ chứng minh được rằng chiếc đồng hồ trong văn phòng hắn chạy nhanh, nhưng chừng đó có lẽ cũng đã đủ. Hầu hết đồng hồ chạy điện, đặc biệt là đồng hồ văn phòng, đều có độ chính xác rất cao. Nếu nó chạy nhanh, hẳn là nó đã bị cố tình chỉnh sớm lên. Và nếu Poland đã chỉnh nó chạy sớm lên, đó chính là bằng chứng cho thấy hắn đang lên kế hoạch tạo dựng bằng chứng ngoại phạm."
+
+"Cảm ơn anh vì chuyện này, anh Velvet. Anh đã giải mã được bí ẩn rồi. Tôi có thể trả thù lao cho anh được không?"
+
+Anh lắc đầu. "Tôi không phải thám tử. Tôi là một tên trộm. Và Felix Poland đã trả tiền cho tôi rồi. Rất hân hạnh được gặp cô."
+
+Sau đó anh quay về với Gloria, bởi vì sau ngần ấy năm, anh biết đã tới lúc phải nói cho cô nghe toàn bộ sự thật. Anh ngồi bên cô cùng những ly rượu, giải thích công việc thực sự của mình, kể cho cô nghe về mức phí tối thiểu anh đặt ra và những món đồ độc nhất vô nhị mà anh đánh cắp. Và ngay cả sau mười ba năm chung sống, anh vẫn không chắc phản ứng của cô sẽ ra sao.
+
+Cô ngồi im lặng hồi lâu, mắt nhìn chằm chằm vào ly rượu của mình, và cuối cùng anh lên tiếng hỏi: "Em nghĩ sao?"
+
+Cô ngẩng đầu lên và mỉm cười. "Em nghĩ anh nên lấy phí ít nhất là hai mươi lăm nghìn đô."
+
+
 
 
 
