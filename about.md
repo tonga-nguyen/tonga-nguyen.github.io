@@ -4,7 +4,7 @@ title: Giới thiệu
 permalink: /about/
 ---
 
-Chào mừng bạn đến với dịch thuật của mình!
+Chào mừng bạn đến với góc dịch thuật của mình!
 
 ### Về trang web này
 Đây là nơi mình tổng hợp, dịch thuật và chia sẻ những truyện ngắn yêu thích từ nhiều tác giả khác nhau. Hy vọng những trang viết tại đây sẽ mang lại cho bạn những phút giây thư giãn nhẹ nhàng.
