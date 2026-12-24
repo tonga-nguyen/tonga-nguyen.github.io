@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Tay trộm quý tộc
+author: Tố Nga dich
 ---
 
 Tại tầng cao nhất của câu lạc bộ Playboy ở London, Nick Velvet đẩy một chồng phỉnh qua mặt bàn roulette phủ nỉ xanh và chờ cô chia bài tóc vàng lanh lợi với đôi chân dài cùng hàm răng trắng đều quay bánh xe.
