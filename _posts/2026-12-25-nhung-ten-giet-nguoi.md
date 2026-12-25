@@ -467,3 +467,5 @@ Họ không nói gì nữa. George lấy khăn lau mặt quầy.
 "Tôi không thể chịu nổi khi nghĩ đến cảnh ông cứ ở trong phòng nằm chờ và hiểu rằng mình đã sẵn sàng. Kinh khủng thật."
 
 "Thôi nào," George nói, "Cậu đừng nghĩ đến nó nữa là tốt nhất."
+
+<p style="text-align: center;"><b>HẾT</b></p>
