@@ -1,6 +1,8 @@
-**NHỮNG TÊN GIẾT NGƯỜI**
-
-**Ernest Hemingway**
+---
+layout: post
+title: NHỮNG TÊN GIẾT NGƯỜI
+author: Ernest Hemingway
+---
 
 Cánh cửa quán ăn Henry mở ra và hai người đàn ông bước vào. Họ ngồi xuống trước quầy.
 
