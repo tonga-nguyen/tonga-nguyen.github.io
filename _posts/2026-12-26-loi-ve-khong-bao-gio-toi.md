@@ -18,7 +18,7 @@ Con đường hào ngoài kia rõ ràng là tuyến phòng thủ cuối cùng, v
 
 Kể từ khi rời Fornaci, Nick Adams chưa gặp một người nào, mặc dù, khi đạp xe dọc con đường qua những xóm làng rậm rạp cây cối, anh đã thấy những khẩu pháo dấu mình dưới những tán lá dâu ngụy trang bên trái đường, anh phát hiện ra chúng nhờ những luồng khí nóng bốc lên trên lớp lá nơi kim loại bị nắng mặt trời thiêu đốt. Giờ đây anh đi tiếp qua thị trấn, ngạc nhiên vì sự hoang vắng của nó, rồi rẽ xuống con đường dưới thấp dưới bờ sông. Ra khỏi thị trấn, có một khoảng đất trống, ở đó con đường đổ dốc và anh có thể nhìn xuống con sông yên bình, khúc cong cuả bờ bên kia và lớp bùn khô trắng dưới nắng nơi quân Áo đã đào hào. Cây cối um tùm và xanh tốt hơn rất nhiều so với lần cuối anh nhìn thấy nó và dù đã trở thành một địa danh lịch sử cũng không làm thay đổi vùng hạ lưu sông này.
 
-Tiểu đoàn đóng quân dọc theo bờ sông bên trái (bên này). Trên bowf soong có nhiều hố cá nhân, ở đó có vài người lính. Nick đã nhận thấy vị trí đặt các khẩu súng máy và những quả pháo hiệu xếp trên giá. Những người lính trong các hố cá nhân đang ngủ. Không ai hỏi han gì. Anh tiếp tục đi và khi rẽ một khúc cua bên bờ sông đầy bùn, một viên thiếu úy trẻ với bộ râu lún phún và đôi mắt đỏ ngầu những tia máu chĩa súng lục vào anh.
+Tiểu đoàn đóng quân dọc theo bờ sông bên trái (bên này). Trên bờ sông có nhiều hố cá nhân, ở đó có vài người lính. Nick đã nhận thấy vị trí đặt các khẩu súng máy và những quả pháo hiệu xếp trên giá. Những người lính trong các hố cá nhân đang ngủ. Không ai hỏi han gì. Anh tiếp tục đi và khi rẽ một khúc cua bên bờ sông đầy bùn, một viên thiếu úy trẻ với bộ râu lún phún và đôi mắt đỏ ngầu những tia máu chĩa súng lục vào anh.
 
 "Anh là ai?"
 
@@ -273,3 +273,6 @@ Anh đứng dậy.
 "Ciao," Nick nói. Anh bắt đầu quay lại theo đường hào đến chỗ để xe. Buổi chiều, sau khi qua con kênh, con đường sẽ có bóng râm. Phía bên kia, những hàng cây hai bên đường hoàn toàn chưa bị pháo kích. Chính trên đoạn đường đó, khi hành quân, họ đã từng gặp trung đoàn kỵ binh Terza Savoia đang phi ngựa trên tuyết với những ngọn giáo trong tay. Hơi thở của những con ngựa tạo ra những làn khói trong không khí lạnh giá. Không, chuyện đó là một nơi khác. Nơi đó ở đâu vậy?
 
 "Mình phải nhanh nhanh lấy cái xe đạp chết tiệt," Nick tự nhủ. "Mình không muốn lạc mất lối về Fornaci."
+
+<p style="text-align: center;"><b>HẾT</b></p>
+
