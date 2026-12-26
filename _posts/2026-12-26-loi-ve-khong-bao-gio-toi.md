@@ -1,6 +1,8 @@
-**LỐI VỀ KHÔNG BAO GIỜ TỚI**
-
-**Ernest Hemingway**
+---
+layout: post
+title: LỐI VỀ KHÔNG BAO GIỜ TỚI
+author: Ernest Hemingway
+---
 
 Cuộc tấn công đã vượt qua cánh đồng, dù bị hỏa lực súng máy từ con đường hào và từ mấy nông trại ngăn chặn, đã tiến vào thị trấn mà không gặp kháng cự, và đã ra đến bờ sông. Nicholas Adams đạp xe dọc con đường. Khi mặt đường quá xấu anh xuống đẩy xe, và qua tư thế của các xác chết Nicholas Adams đã hình dung những gì đã diễn ra ở đây.
 
