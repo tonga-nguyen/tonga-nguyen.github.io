@@ -28,17 +28,23 @@ Nick cho hắn xem thẻ chứng minh quân nhân có ảnh, thông tin cá nhâ
 
 "Tôi sẽ giữ cái này."
 
-"Không được," Nick nói. "Trả giấy chứng minh cho tôi và cất súng đi. Kia kìa. Cho vào bao súng."
+"Không được," Nick nói. "Trả thẻ chứng minh cho tôi và cất súng đi. Kia kìa. Cho vào bao súng."
 
-"Làm sao tôi biết anh là ai?" "Thẻ chứng minh đó."
+"Làm sao tôi biết anh là ai?" 
+
+"Thẻ chứng minh đó."
 
 "Nếu thẻ giả thì sao? Đưa nó cho tôi."
 
-"Đừng có vớ vẩn thế," Nick vui vẻ nói. "Hãy dẫn tôi đến gặp chỉ huy của anh." "Tôi phải đưa anh đến sở chỉ huy tiểu đoàn."
+"Đừng có vớ vẩn thế," Nick vui vẻ nói. "Hãy dẫn tôi đến gặp chỉ huy của anh." 
+
+"Tôi phải đưa anh đến sở chỉ huy tiểu đoàn."
 
 "Được thôi," Nick nói. "Nghe này, cậu có biết Đại úy Paravicini không? Một người cao gầy, ria mép con kiến, trước kia là kiến trúc sư và biết nói tiếng Anh?"
 
-"Anh quen ông ta à?" "Một chút."
+"Anh quen ông ta à?" 
+
+"Một chút."
 
 "Ông ta chỉ huy đại đội nào?" "Đại đội hai."
 
@@ -46,9 +52,11 @@ Nick cho hắn xem thẻ chứng minh quân nhân có ảnh, thông tin cá nhâ
 
 "Tốt rồi," Nick nói. Anh nhẹ nhõm khi biết Para vẫn ổn. "Chúng ta đến sở chỉ huy thôi."
 
-Khi Nick rời khỏi rìa thị trấn thì có ba quả đạn ria nổ tung trên một ngôi nhà đổ nát và sau đó không còn đợt pháo kích nào nữa. Nhưng nét mặt của tay sĩ quan trông như hắn đang ở giữa trận oanh tạc và giọng nói nghe không tự nhiên. Khẩu súng lục của hắn khiến Nick lo lắng.
+Khi Nick rời khỏi rìa thị trấn thì có ba quả đạn ria nổ tung trên một ngôi nhà đổ nát và sau đó không còn đợt pháo kích nào nữa. Nhưng nét mặt của tay sĩ quan trông như hắn đang ở giữa trận oanh kích và giọng nói nghe không tự nhiên. Khẩu súng lục của hắn khiến Nick lo lắng.
 
-"Cất súng đi," anh nói. "Bọn chúng cách anh cả một con sông đấy." "Nếu anh là gián điệp, tôi sẽ bắn anh ngay lập tức," viên thiếu úy nói.
+"Cất súng đi," anh nói. "Bọn chúng cách anh cả một con sông đấy." 
+
+"Nếu anh là gián điệp, tôi sẽ bắn anh ngay lập tức," viên thiếu úy nói.
 
 "Thôi nào," Nick nói. "Ta đến tiểu đoàn thôi." Viên sĩ quan này khiến anh rất bất an.
 
