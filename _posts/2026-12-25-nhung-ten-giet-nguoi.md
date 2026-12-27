@@ -4,6 +4,13 @@ title: NHỮNG TÊN GIẾT NGƯỜI
 author: Ernest Hemingway
 ---
 
+**Nguyên tác:** _The Killers_ (1933)  
+**Tác giả:** Ernest Hemingway (1899–1961)  
+**Người dịch:** \[TỐ NGA\]
+
+
+
+
 **Về tác phẩm và bối cảnh lịch sử:**  
 _Xuất bản lần đầu vào tháng 3 năm 1927 trên tạp chí Scribner's Magazine, "The Killers" là một trong những truyện ngắn kinh điển nhất làm nên tên tuổi của_ **_Ernest Hemingway_** _và định hình dòng văn học tội phạm hiện đại (noir)._
 
