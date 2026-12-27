@@ -4,7 +4,7 @@ title: NHỮNG TÊN GIẾT NGƯỜI
 author: Ernest Hemingway
 ---
 
-**Bối cảnh lịch sử & Góc nhìn dịch thuật:**  
+**Về tác phẩm và bối cảnh lịch sử:**  
 _Xuất bản lần đầu vào tháng 3 năm 1927 trên tạp chí Scribner's Magazine, "The Killers" là một trong những truyện ngắn kinh điển nhất làm nên tên tuổi của_ **_Ernest Hemingway_** _và định hình dòng văn học tội phạm hiện đại (noir)._
 
 _Câu chuyện lấy bối cảnh tại Summit — một thị trấn ngoại ô tĩnh lặng gần Chicago vào những năm 1920, thời kỳ đỉnh cao của_ **_Luật Cấm rượu (Prohibition)_** _tại Mỹ. Đằng sau vẻ bình yên của những quán ăn bình dân ven đường ray tàu điện là thế giới ngầm khốc liệt của các băng đảng xã hội đen, những vụ dàn xếp tỉ số quyền Anh và những bản hợp đồng thanh trừng lạnh lùng. Bằng nguyên lý_ **_"Tảng băng trôi"_** _trứ danh, Hemingway lược bỏ mọi lời giải thích tâm lý, chỉ dùng những đoạn đối thoại cộc lốc, ráo hoảnh để phơi bày sự đối đầu giữa cái ác vô lý và sự ngây thơ của tuổi trẻ._
