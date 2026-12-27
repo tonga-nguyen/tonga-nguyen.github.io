@@ -6,7 +6,7 @@ author: Ernest Hemingway
 
 **Nguyên tác:** _A Way You'll Never Be_ (1933)  
 **Tác giả:** Ernest Hemingway (1899–1961)  
-**Người dịch:** \[Tên hoặc Bút danh của bạn\]
+**Người dịch:** \[TỐ NGA\]
 
 **Về tác phẩm và bối cảnh lịch sử**
 
