@@ -4,6 +4,23 @@ title: LỐI VỀ KHÔNG BAO GIỜ TỚI
 author: Ernest Hemingway
 ---
 
+**LỐI VỀ KHÔNG BAO GIỜ TỚI**  
+**Nguyên tác:** _A Way You'll Never Be_ (1933)  
+**Tác giả:** Ernest Hemingway (1899–1961)  
+**Người dịch:** \[Tên hoặc Bút danh của bạn\]
+
+**Về tác phẩm và bối cảnh lịch sử**
+
+Xuất bản lần đầu năm 1933 trong tập truyện ngắn _Winner Take Nothing_, **_A Way You'll Never Be_** _(Lối về không bao giờ tới)_ là một trong những trang viết ám ảnh nhất của Ernest Hemingway về chấn thương tâm lý hậu chiến (PTSD) — dựa trên chính trải nghiệm cận kề cái chết của nhà văn khi làm tình nguyện viên lái xe cứu thương tại mặt trận Ý trong Thế chiến thứ nhất.
+
+Câu chuyện lấy bối cảnh mùa hè năm 1918 dọc theo tuyến phòng thủ sông Piave (miền Bắc nước Ý), ngay sau một đợt phản công đẫm máu của quân đội Ý đẩy lùi quân Áo-Hung. Nhân vật chính, **Nick Adams**, vừa bình phục sau một chấn thương sọ não nghiêm trọng, được giao một nhiệm vụ kỳ quặc: mặc bộ quân phục Mỹ đi dạo quanh chiến hào Ý để trấn an tinh thần binh sĩ rằng quân tiếp viện Hoa Kỳ sắp đổ bộ.
+
+Xuyên suốt hành trình đạp xe qua những thị trấn đổ nát ngổn ngang xác chết và cuộc hội ngộ với người bạn cũ — Đại úy Paravicini, ẩn sau vẻ ngoài điềm tĩnh và những câu bông đùa chua chát của Nick là một tâm trí đang rạn nứt. Với nghệ thuật "tảng băng trôi" trứ danh, Hemingway không trực tiếp gọi tên nỗi đau, mà để nó trào ra qua những cơn nói sảng về loài châu chấu làm mồi câu cá và giấc mơ lặp đi lặp lại về một ngôi nhà màu vàng bên con kênh — nơi bình yên mà người lính vĩnh viễn không bao giờ còn tìm thấy lối về.
+
+
+
+
+
 Cuộc tấn công đã vượt qua cánh đồng, dù bị hỏa lực súng máy từ con đường hào và từ mấy nông trại ngăn chặn, đã tiến vào thị trấn mà không gặp kháng cự, và đã ra đến bờ sông. Nicholas Adams đạp xe dọc con đường. Khi mặt đường quá xấu anh xuống đẩy xe, và qua tư thế của các xác chết Nicholas Adams đã hình dung những gì đã diễn ra ở đây.
 
 Họ nằm đơn độc hoặc thành từng đám giữa đám cỏ cao ngoài cánh đồng dọc ven đường. Túi áo túi quần bị lộn ra ngoài, ruồi bu đầy và giấy tờ vương vãi xung quanh.
