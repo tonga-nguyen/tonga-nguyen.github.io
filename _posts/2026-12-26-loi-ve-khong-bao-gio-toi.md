@@ -4,18 +4,17 @@ title: LỐI VỀ KHÔNG BAO GIỜ TỚI
 author: Ernest Hemingway
 ---
 
-**LỐI VỀ KHÔNG BAO GIỜ TỚI**  
 **Nguyên tác:** _A Way You'll Never Be_ (1933)  
 **Tác giả:** Ernest Hemingway (1899–1961)  
-**Người dịch:** \[TỐ NGA\]
+**Người dịch:** \[Tên hoặc Bút danh của bạn\]
 
 **Về tác phẩm và bối cảnh lịch sử**
 
-Xuất bản lần đầu năm 1933 trong tập truyện ngắn _Winner Take Nothing_, **_A Way You'll Never Be_** _(Lối về không bao giờ tới)_ là một trong những trang viết ám ảnh nhất của Ernest Hemingway về chấn thương tâm lý hậu chiến (PTSD) — dựa trên chính trải nghiệm cận kề cái chết của nhà văn khi làm tình nguyện viên lái xe cứu thương tại mặt trận Ý trong Thế chiến thứ nhất.
+_Xuất bản lần đầu năm 1933 trong tập truyện ngắn Winner Take Nothing,_ **_A Way You'll Never Be_** _(Lối về không bao giờ tới) là một trong những trang viết ám ảnh nhất của Ernest Hemingway về chấn thương tâm lý hậu chiến (PTSD) — dựa trên chính trải nghiệm cận kề cái chết của nhà văn khi làm tình nguyện viên lái xe cứu thương tại mặt trận Ý trong Thế chiến thứ nhất._
 
-Câu chuyện lấy bối cảnh mùa hè năm 1918 dọc theo tuyến phòng thủ sông Piave (miền Bắc nước Ý), ngay sau một đợt phản công đẫm máu của quân đội Ý đẩy lùi quân Áo-Hung. Nhân vật chính, **Nick Adams**, vừa bình phục sau một chấn thương sọ não nghiêm trọng, được giao một nhiệm vụ kỳ quặc: mặc bộ quân phục Mỹ đi dạo quanh chiến hào Ý để trấn an tinh thần binh sĩ rằng quân tiếp viện Hoa Kỳ sắp đổ bộ.
+_Câu chuyện lấy bối cảnh mùa hè năm 1918 dọc theo tuyến phòng thủ sông Piave (miền Bắc nước Ý), ngay sau một đợt phản công đẫm máu của quân đội Ý đẩy lùi quân Áo-Hung. Nhân vật chính,_ **_Nick Adams_**_, vừa bình phục sau một chấn thương sọ não nghiêm trọng, được giao một nhiệm vụ kỳ quặc: mặc bộ quân phục Mỹ đi dạo quanh chiến hào Ý để trấn an tinh thần binh sĩ rằng quân tiếp viện Hoa Kỳ sắp đổ bộ._
 
-Xuyên suốt hành trình đạp xe qua những thị trấn đổ nát ngổn ngang xác chết và cuộc hội ngộ với người bạn cũ — Đại úy Paravicini, ẩn sau vẻ ngoài điềm tĩnh và những câu bông đùa chua chát của Nick là một tâm trí đang rạn nứt. Với nghệ thuật "tảng băng trôi" trứ danh, Hemingway không trực tiếp gọi tên nỗi đau, mà để nó trào ra qua những cơn nói sảng về loài châu chấu làm mồi câu cá và giấc mơ lặp đi lặp lại về một ngôi nhà màu vàng bên con kênh — nơi bình yên mà người lính vĩnh viễn không bao giờ còn tìm thấy lối về.
+_Xuyên suốt hành trình đạp xe qua những thị trấn đổ nát ngổn ngang xác chết và cuộc hội ngộ với người bạn cũ — Đại úy Paravicini, ẩn sau vẻ ngoài điềm tĩnh và những câu bông đùa chua chát của Nick là một tâm trí đang rạn nứt. Với nghệ thuật "tảng băng trôi" trứ danh, Hemingway không trực tiếp gọi tên nỗi đau, mà để nó trào ra qua những cơn nói sảng về loài châu chấu làm mồi câu cá và giấc mơ lặp đi lặp lại về một ngôi nhà màu vàng bên con kênh — nơi bình yên mà người lính vĩnh viễn không bao giờ còn tìm thấy lối về._
 
 
 
@@ -298,6 +297,16 @@ Anh đứng dậy.
 "Ciao," Nick nói. Anh bắt đầu quay lại theo đường hào đến chỗ để xe. Buổi chiều, sau khi qua con kênh, con đường sẽ có bóng râm. Phía bên kia, những hàng cây hai bên đường hoàn toàn chưa bị pháo kích. Chính trên đoạn đường đó, khi hành quân, họ đã từng gặp trung đoàn kỵ binh Terza Savoia đang phi ngựa trên tuyết với những ngọn giáo trong tay. Hơi thở của những con ngựa tạo ra những làn khói trong không khí lạnh giá. Không, chuyện đó là một nơi khác. Nơi đó ở đâu vậy?
 
 "Mình phải nhanh nhanh lấy cái xe đạp chết tiệt," Nick tự nhủ. "Mình không muốn lạc mất lối về Fornaci."
+
+
+**Một số chú thích trong truyện:**
+
+- **Tập đoàn quân số 3 (_Third Army_):** Lực lượng chủ lực của Quân đội Hoàng gia Ý trấn giữ phòng tuyến hạ lưu sông Piave trong Thế chiến I.
+- **Rượu _grappa_ pha ete (_ether_):** _Grappa_ là loại rượu mạnh chưng cất từ bã nho của Ý. Trong Thế chiến I, binh lính thường pha thêm chất gây mê _ete_ vào rượu mạnh trước giờ xung phong để làm tê liệt nỗi sợ hãi.
+- **Lứa tân binh sinh năm 1899 (_Class of 1899_):** Thế hệ thanh niên 18–19 tuổi của Ý được tổng động viên ra tiền tuyến năm 1918 sau thảm bại Caporetto.
+- **Gaby Delys & Harry Pilcer:** Cặp đôi ngôi sao vũ công – ca sĩ lừng danh tại các sân khấu ca nhạc kịch Paris thời Thế chiến I.
+- **Ngài Henry Wilson (1864–1922):** Thống chế Quân đội Anh, nổi tiếng với câu phát biểu mang tính đế quốc: _"Either you must govern or you must be governed"_ (Hoặc là cai trị, hoặc là bị cai trị).
+
 
 <p style="text-align: center;"><b>HẾT</b></p>
 
