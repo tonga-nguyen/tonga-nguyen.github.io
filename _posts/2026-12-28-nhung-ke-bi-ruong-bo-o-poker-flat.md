@@ -6,12 +6,10 @@ author: Francis Bret Harte
 .
 
 **Nguyên tác:** _The Outcasts of Poker Flat (1869)_
-
 **Tác giả:** Francis Bret Harte (1836–1902)  
-
 **Người dịch:** TỐ NGA
 
-**Về tác phẩm và tác giả**
+**Về tác giả và tác phẩm**
 
 - **_Tác giả:_** _Francis Bret Harte (1836–1902) — nhà văn, nhà thơ người Mỹ tiên phong đưa hình ảnh những trại đãi vàng, tay cờ bạc và cao bồi miền Viễn Tây bước lên văn đàn thế giới._
 - **_Tác phẩm :_** _Truyện được đăng lần đầu trên tạp chí văn chương Overland Monthly số tháng 1 năm 1869, sau đó in trong tập The Luck of Roaring Camp and Other Sketches (1870).  
