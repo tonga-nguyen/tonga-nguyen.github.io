@@ -1,8 +1,14 @@
-**_Những kẻ bị ruồng bỏ ở Poker Flat_**
+---
+layout: post
+title: Những kẻ bị ruồng bỏ ở Poker Flat
+author: Francis Bret Harte
+---
+.
 
 **Nguyên tác:** _The Outcasts of Poker Flat (1869)_
 
 **Tác giả:** Francis Bret Harte (1836–1902)  
+
 **Người dịch:** TỐ NGA
 
 **Về tác phẩm và tác giả**
