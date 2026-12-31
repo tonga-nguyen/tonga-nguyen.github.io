@@ -55,3 +55,13 @@ Trong cái cách chào hỏi con nít và hồ hởi của cậu ta, rõ là c�
 Thằng Khờ mau lẹ khai hết mọi chuyện, trong khi Piney, một cô gái mười lăm tuổi mập mạp, xinh xẻo, xuất hiện từ phía sau một cây thông, mặt cô đỏ như một quả gấc chín, và cô cưỡi ngựa đến cạnh người yêu.
 
 Ông Oakhurst ít bận tâm đến chuyện tình cảm, càng không bận tâm đến phép tắc; Nhưng ông mơ hồ linh cảm một chuyện chẳng lành. Tuy nhiên, ông vẫn đủ nhạy bén để đá mạnh chú Billy, trong lúc gã toan mở miệng, và chú Billy cũng đủ tỉnh táo để nhận ra sức mạnh răn đe trong cú đá của ông Oakhurst.
+
+Rồi ông cố gắng can ngăn Tom Simson đừng chùng chình thêm nữa, nhưng vô ích. Ông còn nói thẳng một sự thật, họ không có lương thực, cũng không có đồ nghề để dựng trại. Nhưng thật hết thuốc chữa, Thằng Khờ đã đáp lại rằng, cậu có mang theo một con la chở đầy lương thực, đảm bảo cho cả đoàn, và cậu lại phát hiện ra một chòi gỗ sơ sài gần con đường mòn. "Piney có thể ở với bà Oakhurst," Thằng Khờ nói và chỉ vào Nữ công tước, "còn tôi thì tự lo được."
+
+Chỉ nhờ cú đá cảnh cáo của ông Oakhurst mới cứu cho chú Billy khỏi phá lên cười ầm ĩ. Nên gã thấy phải chuồn lẹ lên trên hẻm núi để lấy lại tinh thần. Ở đó, gã kể lại câu chuyện tiếu lâm kia với hàng thông cao, cùng nhiều cái vỗ đùi vỗ vế, bộ mặt nhăn nhó và những lời chửi thề quen thuộc. Khi quay lại, gã thấy mọi người đang ngồi trò chuyện vui vẻ bên đống lửa, lúc này không khí đã trở lạnh khác thường và bầu trời thì u ám.
+
+Piney đang líu la líu lô nói chuyện với Nữ công tước và cô ta thì lắng nghe một cách chăm chú và hào hứng, một thái độ mà nhiều ngày qua không thấy ở cô. Thằng Khờ cũng đang thao thao bất tuyệt y chang với ông Oakhurst và Mẹ Shipton, bà này đã thoải mái trở nên thân thiện hơn.
+
+" Cha , bộ đây là buổi picnic sao?" chú Billy nghì thầm khinh bỉ, khi gã quan sát nhóm người giữa rừng, ánh lửa bập bùng và bầy súc vật bị cột ở phía trước.
+
+Đột nhiên một ý tưởng lóe lên trong hơi men đang làm mụ mị đầu óc gã. Rõ ràng là một trò đùa, hài quá trời và gã lại vỗ đùi và vội nhét nắm đấm vào miệng.
