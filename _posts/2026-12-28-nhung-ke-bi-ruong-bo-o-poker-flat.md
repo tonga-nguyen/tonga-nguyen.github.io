@@ -32,7 +32,7 @@ Thực tế, thị trấn Poker Flat đang 'nhắm tới vài đứa.' Gần đ�
 
 
 <div style="text-align: center; margin: 20px 0;">
-  <img src="{{ site.baseurl }}/images/Outcasts.jpg" alt="" style="width: 80%; max-width: 100%; border-radius: 6px;">
+  <img src="{{ site.baseurl }}/images/outcasts.jpg" alt=" " style="width: 80%; max-width: 100%; border-radius: 6px;">
 </div>
 
 
