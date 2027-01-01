@@ -30,6 +30,12 @@ Thực tế, thị trấn Poker Flat đang 'nhắm tới vài đứa.' Gần đ�
 
 Ông Oakhurst chấp nhận bản án với sự điềm tĩnh của bậc triết gia, hoàn toàn lạnh lùng dù nhận thấy sự do dự của mấy tay phán xử. Ông là một tay chơi liều lĩnh để không chấp nhận số phận. Với ông, cuộc đời chỉ là một canh bạc đầy rủi ro, và biết rằng tỷ lệ thắng thường nghiêng về phía nhà cái.
 
+
+<div style="text-align: center; margin: 20px 0;">
+  <img src="{{ site.baseurl }}/images/Outcasts.jpg" alt="" style="width: 80%; max-width: 100%; border-radius: 6px;">
+</div>
+
+
 Một toán lính vũ trang đã áp tải những kẻ bị trục xuất khỏi Poker Flat ra vùng ngoại ô thị trấn. Ngoài ông Oakhurst, là một kẻ nổi tiếng là lạnh lùng liều mạng, và là đối tượng chính của toán lính vũ trang, nhóm người lưu vong còn có một cô gái trẻ được gọi thân mật là 'Nữ công tước'; một phụ nữ khác có biệt danh 'Mẹ Shipton'; và 'Chú Billy,' là một tay chôm chỉa vàng ở các máng đãi và là một tên nát rượu.
 
 Đoàn diễu hành lên đường, đám đông không buông ra lời bình luận nào, toán lính cũng im lìm không nói. Chỉ khi đến khe núi đánh dấu địa giới cuối cùng của thị trấn Poker Flat, tay chỉ huy toán lính mới lên tiếng ngắn gọn và thẳng thừng: những kẻ lưu đày tuyệt đối cấm quay về, nếu không muốn mất mạng.
