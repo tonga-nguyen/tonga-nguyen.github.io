@@ -65,3 +65,19 @@ Piney đang líu la líu lô nói chuyện với Nữ công tước và cô ta t
 " Cha , bộ đây là buổi picnic sao?" chú Billy nghì thầm khinh bỉ, khi gã quan sát nhóm người giữa rừng, ánh lửa bập bùng và bầy súc vật bị cột ở phía trước.
 
 Đột nhiên một ý tưởng lóe lên trong hơi men đang làm mụ mị đầu óc gã. Rõ ràng là một trò đùa, hài quá trời và gã lại vỗ đùi và vội nhét nắm đấm vào miệng.
+
+Khi bóng tối âm thầm trùm lên dãy núi, làn gió nhẹ lay động những ngọn thông và rền rĩ luồn trong cánh rừng tăm tối. Căn chòi gỗ xiêu vẹo, được vá víu lại và che phủ bằng những cành thông, được dành riêng cho các quý cô quý bà. Khi đôi tình nhân chia tay, họ trao nhau một nụ hôn chân thành và mộc mạc mà những đỉnh thông đung đưa trên cao cũng có thể nghe rõ. Nàng Công tước mềm lòng và Mẹ Shipton độc ác có lẽ quá sốc nên không thốt lên lời bình phẩm nào và lặng lẽ bước vô chòi. Lửa được thêm vô, những người đàn ông nằm xuống trước cửa, và chỉ sau vài phút đã ngủ thiếp đi.
+
+Ông Oakhurst là người tỉnh ngủ. Lúc gần sáng, ông tỉnh dậy với cảm giác tê buốt và lạnh cóng. Khi ông nhóm lại ngọn lửa sắp tàn, gió thổi mạnh tạt lên má một thứ khiến mặt ông không còn giọt máu – tuyết!
+
+Ông nhỏm dậy với ý định đánh thức những người đang ngủ, vì không còn thời gian để chần chừ. Nhưng khi quay lại chỗ chú Billy nằm, ông phát hiện gã đã biến mất. Một nghi ngờ lóe lên trong đầu, và một lời nguyền rủa bật ra trên môi. Ông chạy đến chỗ cột mấy con la – chúng không còn ở đó nữa. Tuyết đã làm mất hết mọi dấu chân.
+
+Sự phấn khích bất ngờ đã khiến ông Oakhurst quay lại bên đống lửa với sự điềm tĩnh vốn có. Ông không đánh thức những người đang ngủ. Thằng Khờ ngủ ngon lành, với nụ cười vui vẻ trên bộ mặt đầy tàn nhang; nàng trinh nữ Piney ngủ bên cạnh các người chị của mình, như thể được các thần hộ mệnh chăm sóc; và ông Oakhurst, kéo chăn choàng lên vai, vuốt ria mép và ngồi chờ tròi sáng. Bình minh ló dạng chậm rãi trong màn sương mù mịt của những bông tuyết xoáy tít chói ngời và hỗn loạn. Cảnh vật xung quanh đã thay đổi đến kỳ ảo. Ông nhìn ra phía thung lũng, tóm tắt hiện tại và tương lai trong mấy từ, "Kẹt cứng trong tuyết rồi."
+
+Một cuộc kiểm kê cẩn thận số lương thực đã được cất giữ trong chòi, nhờ vậy mà may mắn thoát khỏi bàn tay nhơ nhớp của chú Billy, cho thấy rằng nếu chi li và tiết kiệm, họ có thể cầm cự cỡ mười ngày.
+
+"Tức là," ông Oakhurst nói nhỏ với Thằng Khờ, "nếu cậu chịu chia sớt với tụi này, thì mình sẽ chờ Chú Billy mang đồ tiếp tế quay lại. Còn không — mà theo tui thì cậu cũng khỏi …"
+
+Vì lý do khó hiểu nào đó, ông Oakhurst không nỡ tiết lộ sự gian xảo của chú Billy, nên ông bịa chuyện gã lang thang ra khỏi trại và vô tình làm đàn súc vật hoảng loạn chạy mất. Ông cũng đã cảnh báo Nữ công tước và Mẹ Shipton, những người tất nhiên biết sự thật về vụ đào thoát của gã đồng bọn phản bội.
+
+" Rồi bọn nhỏ sẽ phát hiện ra sự thật về tất cả tụi ta, khi mọi chuyện vỡ lở," ông nói thêm đầy ẩn ý, " bây giờ làm chúng sợ hãi cũng chẳng ích gì."
