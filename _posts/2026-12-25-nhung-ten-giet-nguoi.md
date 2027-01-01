@@ -60,6 +60,10 @@ George nhìn đồng hồ treo trên tường phía sau quầy.
 
 "Tao, thịt xông khói và trứng," người kia nói. Hắn có vóc dáng tương đương với Al. Nét mặt chúng khác nhau, nhưng trang phục thì giống hệt nhau. Cả hai đều khoác những chiếc bành tô quá chật. Chúng ngồi chồm về trước, khuỷu tay tì trên mặt quầy.
 
+<div style="text-align: center; margin: 20px 0;">
+  <img src="{{ site.baseurl }}/images/killers.jpg" alt="The Killers" style="width: 80%; max-width: 100%; border-radius: 6px;">
+</div>
+
 "Có gì để uống?" Al hỏi.
 
 "Bia ít cồn Silver, nước mạch nha Bevo, soda gừng," George nói.
